@@ -1,0 +1,146 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 1000,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 1152128,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 7.07085693359375,
+      "valid": 5.5666985511779785,
+      "ppl": 261.5691151285346,
+      "lr": 0.0006,
+      "seconds": 1.603195199975744,
+      "tokens_s": 510979.57379887014,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.855802917480469,
+      "valid": 4.393711090087891,
+      "ppl": 80.9402388251678,
+      "lr": 0.0005837170076121953,
+      "seconds": 3.1695179999805987,
+      "tokens_s": 516924.0244131849,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 4.269798889160156,
+      "valid": 4.128006935119629,
+      "ppl": 62.05412171313996,
+      "lr": 0.000536831999642124,
+      "seconds": 4.559654299984686,
+      "tokens_s": 538988.2298770444,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    },
+    {
+      "step": 400,
+      "tokens": 3276800,
+      "train": 4.080570373535156,
+      "valid": 3.9692111015319824,
+      "ppl": 52.94274790788056,
+      "lr": 0.000465,
+      "seconds": 5.940667300019413,
+      "tokens_s": 551587.8662299927,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    },
+    {
+      "step": 500,
+      "tokens": 4096000,
+      "train": 3.9446728515625,
+      "valid": 3.8365163803100586,
+      "ppl": 46.3636793608317,
+      "lr": 0.0003768850079700712,
+      "seconds": 7.340179199934937,
+      "tokens_s": 558024.5234389246,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    },
+    {
+      "step": 600,
+      "tokens": 4915200,
+      "train": 3.8410992431640625,
+      "valid": 3.7330946922302246,
+      "ppl": 41.808291965179336,
+      "lr": 0.00028311499202992885,
+      "seconds": 8.859471599920653,
+      "tokens_s": 554796.0670751539,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    },
+    {
+      "step": 700,
+      "tokens": 5734400,
+      "train": 3.7591815185546875,
+      "valid": 3.663501501083374,
+      "ppl": 38.997654413733784,
+      "lr": 0.00019500000000000008,
+      "seconds": 10.242923500016332,
+      "tokens_s": 559840.166724945,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    },
+    {
+      "step": 800,
+      "tokens": 6553600,
+      "train": 3.6993807983398437,
+      "valid": 3.617004871368408,
+      "ppl": 37.22590431040211,
+      "lr": 0.00012316800035787597,
+      "seconds": 11.604867500020191,
+      "tokens_s": 564728.5503249905,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    },
+    {
+      "step": 900,
+      "tokens": 7372800,
+      "train": 3.6685305786132814,
+      "valid": 3.5866222381591797,
+      "ppl": 36.11189231720995,
+      "lr": 7.628299238780477e-05,
+      "seconds": 12.97604290000163,
+      "tokens_s": 568185.544454317,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    },
+    {
+      "step": 1000,
+      "tokens": 8192000,
+      "train": 3.64898193359375,
+      "valid": 3.5660886764526367,
+      "ppl": 35.3779475851021,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 14.340366399963386,
+      "tokens_s": 571254.5810559565,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time itchftereet forward forward restless restless name agreed watched f pray seen Waser ducks Jane Ella butter butter avo norm biglly; competit opened\u0006 pushing boss trumpetave needed different hope hope kick differentV pictures Marytime\ufffdmore camerabow pr trumpetS anc hivepeci slowJ name rel shout teacher norm f",
+    "100": "Once upon a time, the happy said a day.\n The so. She \" was in is very but and of his the big it the his for and the park. The' to to and very with. She the you for a big was hers. He. she with and said,",
+    "500": "Once upon a time, there was a little girl named Lily. She loved to play with her mom. She was so sad, she asked the sun with her mom. She loved to play with her mom.\nOne day, Lily were friends. She was happy and put a big, \"Yes, Lily. You",
+    "1000": "Once upon a time, there was a little girl named Lily. She loved to play with her mom. One day, Lily's mom went to the toy and gave her. She picked up and tried to the kitchen. She was a while, her mommy. Lily was a big, but it was so excited to"
+  },
+  "best_step": 1000
+}
