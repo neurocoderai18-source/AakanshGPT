@@ -1,0 +1,98 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "context": 64,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 300,
+  "batch": 8192,
+  "seed": 71,
+  "tag": "bpe",
+  "amp": true,
+  "params": 1127552,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 50,
+      "tokens": 409600,
+      "train": 7.259835815429687,
+      "valid": 6.022770404815674,
+      "ppl": 412.7204159721458,
+      "lr": 0.0005927221150565523,
+      "seconds": 0.6439759000204504,
+      "tokens_s": 636048.647141908,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 5.540363159179687,
+      "valid": 5.041229724884033,
+      "ppl": 154.66008749167298,
+      "lr": 0.0005152852422245581,
+      "seconds": 1.4805560000240803,
+      "tokens_s": 553305.6500305806,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 150,
+      "tokens": 1228800,
+      "train": 4.8041683959960935,
+      "valid": 4.550777435302734,
+      "ppl": 94.70600749552452,
+      "lr": 0.0003768850079700712,
+      "seconds": 2.164749199990183,
+      "tokens_s": 567640.8149293102,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.48421630859375,
+      "valid": 4.368948459625244,
+      "ppl": 78.96055781489176,
+      "lr": 0.00022305846316942766,
+      "seconds": 3.0125195001019165,
+      "tokens_s": 543863.6994530895,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 250,
+      "tokens": 2048000,
+      "train": 4.3656298828125,
+      "valid": 4.28670597076416,
+      "ppl": 72.7265102508772,
+      "lr": 0.00010441829091850711,
+      "seconds": 3.6943450000835583,
+      "tokens_s": 554360.7865409643,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 4.3038397216796875,
+      "valid": 4.2494587898254395,
+      "ppl": 70.06748084961602,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 4.394921300001442,
+      "tokens_s": 559190.9006423376,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time prep ex Ell parkwor Peter sunshine alive pencil auntughtsp against lift cere loved grate stairs hun handsB surf Mom someone sofa cudd both could useshine rose cats closet forward much strong Millie mor morthy acorn acorn flamegerimbancyS kitckeep crocod clean crocod skipped boats Mittens disturAt colorsook jar",
+    "50": "Once upon a time he the girl said a day.', \". mom little was in were very but and there his play it it the day with ands they you.'' and and \" mom little girl.!\"\n her of was her not. He. she her and said, and the said a",
+    "150": "Once upon a time, the girl said, I's, \"Look, \"I's very excited and started to take it it up. One day, they would be much to know you to play. She saw a time, \"I's. He was a time, \"I's friends.",
+    "300": "Once upon a time, the girl said, I't make her mom says. He loved to take you and started to take it.\nThe little girl named Lily. The little girl named Tom said. It was a big girl were so happy. They did not. He had many time, \"Let't"
+  },
+  "best_step": 300
+}

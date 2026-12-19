@@ -1,0 +1,126 @@
+[
+  {
+    "bits": 32,
+    "bytes": 49298083,
+    "ratio": 1.0,
+    "valid": 1.7438778794603422,
+    "test_ppl": 5.775538218090874,
+    "agreement": 1.0,
+    "sample": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, black cat on the ground. She picked up the cat and ran to say hello. The cat was scared and ran away.\nLily ran and ran, but the cat caught up with her. She ran all the way back to her house. When she got there,",
+    "length": 96,
+    "cache": true,
+    "sdpa": true,
+    "first_ms": 3.630099934525788,
+    "decode_ms": 4.378709473990296,
+    "seconds": 0.4196074999636039,
+    "tokens_s": 228.78523383954501,
+    "peak_MiB": 61.16259765625,
+    "trials": [
+      [
+        0.003852599998936057,
+        0.4834765000268817
+      ],
+      [
+        0.003630099934525788,
+        0.4196074999636039
+      ],
+      [
+        0.0031120000639930367,
+        0.3833682000404224
+      ]
+    ]
+  },
+  {
+    "bits": 16,
+    "bytes": 24660643,
+    "ratio": 1.9990591080694855,
+    "valid": 1.7438784737605602,
+    "test_ppl": 5.775540342080108,
+    "agreement": 0.9998397827148438,
+    "sample": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, black cat on the ground. She picked up the cat and ran to say hello. The cat was scared and ran away.\nLily ran and ran, but the cat caught up with her. She ran all the way back to her house. When she got there,",
+    "length": 96,
+    "cache": true,
+    "sdpa": true,
+    "first_ms": 3.020099946297705,
+    "decode_ms": 3.9911431579017327,
+    "seconds": 0.382112400024198,
+    "tokens_s": 251.23497691757873,
+    "peak_MiB": 61.16259765625,
+    "trials": [
+      [
+        0.003052700078114867,
+        0.41857880004681647
+      ],
+      [
+        0.003020099946297705,
+        0.3818512000143528
+      ],
+      [
+        0.002953800023533404,
+        0.382112400024198
+      ]
+    ]
+  },
+  {
+    "bits": 8,
+    "bytes": 12542175,
+    "ratio": 3.9305848467271427,
+    "valid": 1.743932022480294,
+    "test_ppl": 5.776046928088792,
+    "agreement": 0.9939422607421875,
+    "sample": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, black cat on the ground. She picked up the cat and ran to say hello. The cat was scared and ran away.\nLily ran and ran, but the cat caught up with her. She ran all the way back to her house. When she got there,",
+    "length": 96,
+    "cache": true,
+    "sdpa": true,
+    "first_ms": 3.1752000795677304,
+    "decode_ms": 4.012386315796328,
+    "seconds": 0.3843519000802189,
+    "tokens_s": 249.77110814325007,
+    "peak_MiB": 61.16259765625,
+    "trials": [
+      [
+        0.003508000052534044,
+        0.3939082999713719
+      ],
+      [
+        0.0029844000237062573,
+        0.3828468000283465
+      ],
+      [
+        0.0031752000795677304,
+        0.3843519000802189
+      ]
+    ]
+  },
+  {
+    "bits": 4,
+    "bytes": 6398047,
+    "ratio": 7.705176751593103,
+    "valid": 1.7842379913199693,
+    "test_ppl": 6.016157353725095,
+    "agreement": 0.8930587768554688,
+    "sample": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park with her friends. One day, she found a shiny rock and showed it to her friends. They all thought it was very pretty. \nLater that day, Lily and her friends were playing hide-and-seek. Lily looked up and saw a butterfly. She was so happy and picked it up.",
+    "length": 96,
+    "cache": true,
+    "sdpa": true,
+    "first_ms": 3.1417999416589737,
+    "decode_ms": 4.0739631586659115,
+    "seconds": 0.39000250003300607,
+    "tokens_s": 246.1522682338587,
+    "peak_MiB": 61.16259765625,
+    "trials": [
+      [
+        0.003206999972462654,
+        0.4218513999367133
+      ],
+      [
+        0.0031417999416589737,
+        0.38428959995508194
+      ],
+      [
+        0.002975999959744513,
+        0.39000250003300607
+      ]
+    ]
+  }
+]

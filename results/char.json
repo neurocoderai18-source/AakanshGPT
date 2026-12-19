@@ -1,0 +1,146 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "context": 256,
+    "vocab": 340,
+    "dropout": 0.1
+  },
+  "steps": 1000,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "char",
+  "amp": true,
+  "params": 671360,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 4.027249755859375,
+      "valid": 2.5706191062927246,
+      "ppl": 13.073916079599329,
+      "lr": 0.0006,
+      "seconds": 0.9520637999521568,
+      "tokens_s": 860446.5373446259,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 2.41202880859375,
+      "valid": 2.3098621368408203,
+      "ppl": 10.07303585873785,
+      "lr": 0.0005837170076121953,
+      "seconds": 2.0905523999826983,
+      "tokens_s": 783716.3038886562,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 2.2905900573730467,
+      "valid": 2.2341041564941406,
+      "ppl": 9.338112616449175,
+      "lr": 0.000536831999642124,
+      "seconds": 3.2598628000123426,
+      "tokens_s": 753896.7590877429,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    },
+    {
+      "step": 400,
+      "tokens": 3276800,
+      "train": 2.2416671752929687,
+      "valid": 2.179647445678711,
+      "ppl": 8.843188004931147,
+      "lr": 0.000465,
+      "seconds": 4.313332799938507,
+      "tokens_s": 759690.9749339804,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    },
+    {
+      "step": 500,
+      "tokens": 4096000,
+      "train": 2.1752980041503904,
+      "valid": 2.0976204872131348,
+      "ppl": 8.14676150727293,
+      "lr": 0.0003768850079700712,
+      "seconds": 5.312220899970271,
+      "tokens_s": 771052.2730752636,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    },
+    {
+      "step": 600,
+      "tokens": 4915200,
+      "train": 2.1070957946777344,
+      "valid": 2.0376806259155273,
+      "ppl": 7.67279246902714,
+      "lr": 0.00028311499202992885,
+      "seconds": 6.486976900021546,
+      "tokens_s": 757702.7135681144,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    },
+    {
+      "step": 700,
+      "tokens": 5734400,
+      "train": 2.0595152282714846,
+      "valid": 1.982508659362793,
+      "ppl": 7.260935369870203,
+      "lr": 0.00019500000000000008,
+      "seconds": 7.526496700011194,
+      "tokens_s": 761894.9729947363,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    },
+    {
+      "step": 800,
+      "tokens": 6553600,
+      "train": 2.0156854248046874,
+      "valid": 1.9340486526489258,
+      "ppl": 6.917460016757902,
+      "lr": 0.00012316800035787597,
+      "seconds": 8.778171699959785,
+      "tokens_s": 746579.1538379255,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    },
+    {
+      "step": 900,
+      "tokens": 7372800,
+      "train": 1.981106719970703,
+      "valid": 1.901475191116333,
+      "ppl": 6.695764692828262,
+      "lr": 7.628299238780477e-05,
+      "seconds": 9.945711000007577,
+      "tokens_s": 741304.4678248124,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    },
+    {
+      "step": 1000,
+      "tokens": 8192000,
+      "train": 1.9578297424316407,
+      "valid": 1.8792998790740967,
+      "ppl": 6.5489182220878295,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 10.912161199958064,
+      "tokens_s": 750722.04762073,
+      "peak_MiB": 683.74462890625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time\ufffdF}\ufffd4\ufffd\ufffd'\ufffd\ufffdJ\u0012\u2018\ufffd\u001c\u00bb\ufffd\ufffd\ufffd\ufffd\u0012Z|J\ufffd1\ufffdp\ufffd\ufffd\u0012J'\ufffdq |l\ufffd\u0012x\n\ufffdJ\ufffdHs8r\ufffd|\ufffd\\\u001c\u000fP5|",
+    "100": "Once upon a timey cle g i hee ther ore o me oly at s ol Tho oant co fare t s",
+    "500": "Once upon a timet cind ie hew ther, smis mit ling sande and bint co fave the",
+    "1000": "Once upon a time. The gickeded wher her was pling ound the foff the farr the"
+  },
+  "best_step": 1000
+}

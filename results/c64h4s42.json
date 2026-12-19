@@ -1,0 +1,98 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "context": 64,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 300,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 1127552,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 50,
+      "tokens": 409600,
+      "train": 7.261689453125,
+      "valid": 6.032547950744629,
+      "ppl": 416.77560136947176,
+      "lr": 0.0005927221150565523,
+      "seconds": 0.6425762000726536,
+      "tokens_s": 637434.1283628122,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 5.54064208984375,
+      "valid": 5.051679611206055,
+      "ppl": 156.28474176641285,
+      "lr": 0.0005152852422245581,
+      "seconds": 1.4799282000167295,
+      "tokens_s": 553540.3676953649,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 150,
+      "tokens": 1228800,
+      "train": 4.807544555664062,
+      "valid": 4.573105335235596,
+      "ppl": 96.8443775735094,
+      "lr": 0.0003768850079700712,
+      "seconds": 2.168657200061716,
+      "tokens_s": 566617.9052941288,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.4941778564453125,
+      "valid": 4.382831573486328,
+      "ppl": 80.06442102901067,
+      "lr": 0.00022305846316942766,
+      "seconds": 3.013004200067371,
+      "tokens_s": 543776.2084644174,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 250,
+      "tokens": 2048000,
+      "train": 4.371681213378906,
+      "valid": 4.303863525390625,
+      "ppl": 73.98508548499127,
+      "lr": 0.00010441829091850711,
+      "seconds": 3.690492400084622,
+      "tokens_s": 554939.4980336607,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 4.315432434082031,
+      "valid": 4.2661309242248535,
+      "ppl": 71.24544763210982,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 4.3685227000387385,
+      "tokens_s": 562570.0422658229,
+      "peak_MiB": 707.0361328125,
+      "micro": 128
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time milk bounced happened ladderlease ig ig rolled shar laser mud lebye ig cry excite spid veil place start cri hel disappeared|ates Then\ufffd ableyer down nuts instead originalld muchThey jokes smiled1 classroom dessert wand above wavedeorgeMia blocks climbStopStop marble So mud cake woman poples gl bite sil",
+    "50": "Once upon a time he the \" said a day the',s. mom \" was in is very you and there his the it it the day with ands they you. She so and and very mom. She thet\n were of day her not. and. she her and time to, the said a",
+    "150": "Once upon a time, the girl. She was happy. The sky. She was a time, \"We't get a big girl.\" He saw a little girl. The toys. It was very happy. She saw a time, \"I her mommy. He was a time, \"I, \"You'",
+    "300": "Once upon a time, the girl named a big dog. The sky. She was a time there was a little boy named Lily. They wanted to be better.\nTom. She had a little girl smiled and found a big girl were so happy. They did not see a time, there was a time there was"
+  },
+  "best_step": 300
+}

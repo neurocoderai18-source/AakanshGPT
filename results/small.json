@@ -1,0 +1,146 @@
+{
+  "config": {
+    "layers": 5,
+    "width": 256,
+    "heads": 4,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 1000,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 5063424,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 6.34803466796875,
+      "valid": 4.701789379119873,
+      "ppl": 110.14408575052968,
+      "lr": 0.0006,
+      "seconds": 3.1946370999794453,
+      "tokens_s": 256429.75222608878,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.303707275390625,
+      "valid": 4.021605014801025,
+      "ppl": 55.790578709524254,
+      "lr": 0.0005837170076121953,
+      "seconds": 6.587643399951048,
+      "tokens_s": 248708.05848600954,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 3.917305908203125,
+      "valid": 3.744858980178833,
+      "ppl": 42.30304123087722,
+      "lr": 0.000536831999642124,
+      "seconds": 9.634763499954715,
+      "tokens_s": 255076.31816925772,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    },
+    {
+      "step": 400,
+      "tokens": 3276800,
+      "train": 3.6866534423828123,
+      "valid": 3.5354905128479004,
+      "ppl": 34.311840985978975,
+      "lr": 0.000465,
+      "seconds": 12.697823000024073,
+      "tokens_s": 258059.98398259195,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    },
+    {
+      "step": 500,
+      "tokens": 4096000,
+      "train": 3.512431640625,
+      "valid": 3.3633689880371094,
+      "ppl": 28.886344882357903,
+      "lr": 0.0003768850079700712,
+      "seconds": 15.73719449993223,
+      "tokens_s": 260275.1081215676,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    },
+    {
+      "step": 600,
+      "tokens": 4915200,
+      "train": 3.3621481323242186,
+      "valid": 3.2579233646392822,
+      "ppl": 25.995497881897567,
+      "lr": 0.00028311499202992885,
+      "seconds": 19.0564982999349,
+      "tokens_s": 257927.7642008758,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    },
+    {
+      "step": 700,
+      "tokens": 5734400,
+      "train": 3.265068359375,
+      "valid": 3.1636106967926025,
+      "ppl": 23.655856035756905,
+      "lr": 0.00019500000000000008,
+      "seconds": 22.0956593999872,
+      "tokens_s": 259526.08592451975,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    },
+    {
+      "step": 800,
+      "tokens": 6553600,
+      "train": 3.2014208984375,
+      "valid": 3.1029393672943115,
+      "ppl": 22.263295201282492,
+      "lr": 0.00012316800035787597,
+      "seconds": 25.13955740001984,
+      "tokens_s": 260688.75818771686,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    },
+    {
+      "step": 900,
+      "tokens": 7372800,
+      "train": 3.1526217651367188,
+      "valid": 3.0642032623291016,
+      "ppl": 21.417391145255454,
+      "lr": 7.628299238780477e-05,
+      "seconds": 28.177099599968642,
+      "tokens_s": 261659.2944153913,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    },
+    {
+      "step": 1000,
+      "tokens": 8192000,
+      "train": 3.11966064453125,
+      "valid": 3.041858673095703,
+      "ppl": 20.944135380948907,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 31.23975279997103,
+      "tokens_s": 262229.98794048064,
+      "peak_MiB": 888.896484375,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a timeittens hadirt practittens missingHi seed frightenedPMeoup scare frightened WeHi wandered land ser movedisterakingict tools gearetterpper backpackAlice land We stared press orangeittens mir mark moderittensetterepend\ufffd orange langu refused gro pack Bearso deafls mark complet ending embarrassed mir mir wantedane nosy",
+    "100": "Once upon a time, the happy. One day, she, \"Look, \"I's very excited and started to take it it.\"\nThey could go to the little girl named \"You's. She saw a time, \"I's. He was a time, \"I's. He",
+    "500": "Once upon a time, there was a little girl named Lily. She loved to play with her toys. One day, Lily's mommy went to the park to play with her toys.\nAs she saw a big boy came to her friends, her mommy. Lily was so happy and asked her, \"You'",
+    "1000": "Once upon a time, there was a little girl named Lily. She loved to play with her toys. One day, Lily's mommy went to bed and saw a big house. Lily asked her mom if she could take a toy car. Her mom gave Lily a toy and dad how to have a kiss. Lily"
+  },
+  "best_step": 1000
+}

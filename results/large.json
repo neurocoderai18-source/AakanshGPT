@@ -1,0 +1,146 @@
+{
+  "config": {
+    "layers": 9,
+    "width": 512,
+    "heads": 8,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 1000,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 30600704,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 5.760346069335937,
+      "valid": 4.302762985229492,
+      "ppl": 73.90370671560594,
+      "lr": 0.0006,
+      "seconds": 13.001763800042681,
+      "tokens_s": 63006.83604153083,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.0255517578125,
+      "valid": 3.766507387161255,
+      "ppl": 43.22881933918741,
+      "lr": 0.0005837170076121953,
+      "seconds": 26.793019499978982,
+      "tokens_s": 61150.255946377576,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 3.616507568359375,
+      "valid": 3.41686749458313,
+      "ppl": 30.473805988992638,
+      "lr": 0.000536831999642124,
+      "seconds": 40.24059390008915,
+      "tokens_s": 61072.657279905485,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    },
+    {
+      "step": 400,
+      "tokens": 3276800,
+      "train": 3.3213565063476564,
+      "valid": 3.1536412239074707,
+      "ppl": 23.421191305879674,
+      "lr": 0.000465,
+      "seconds": 53.65714220004156,
+      "tokens_s": 61069.22332508163,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    },
+    {
+      "step": 500,
+      "tokens": 4096000,
+      "train": 3.1190826416015627,
+      "valid": 2.9852349758148193,
+      "ppl": 19.79115213214088,
+      "lr": 0.0003768850079700712,
+      "seconds": 67.23369280004408,
+      "tokens_s": 60921.835904234526,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    },
+    {
+      "step": 600,
+      "tokens": 4915200,
+      "train": 2.9784835815429687,
+      "valid": 2.859631061553955,
+      "ppl": 17.45508589621321,
+      "lr": 0.00028311499202992885,
+      "seconds": 81.09408010006882,
+      "tokens_s": 60611.08275640738,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    },
+    {
+      "step": 700,
+      "tokens": 5734400,
+      "train": 2.864130859375,
+      "valid": 2.7577710151672363,
+      "ppl": 15.76466455858214,
+      "lr": 0.00019500000000000008,
+      "seconds": 94.51358060003258,
+      "tokens_s": 60672.762195595235,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    },
+    {
+      "step": 800,
+      "tokens": 6553600,
+      "train": 2.7806671142578123,
+      "valid": 2.685225009918213,
+      "ppl": 14.661499992052692,
+      "lr": 0.00012316800035787597,
+      "seconds": 107.94480599998496,
+      "tokens_s": 60712.508946478745,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    },
+    {
+      "step": 900,
+      "tokens": 7372800,
+      "train": 2.719030456542969,
+      "valid": 2.642850875854492,
+      "ppl": 14.053210511805082,
+      "lr": 7.628299238780477e-05,
+      "seconds": 121.38888700003736,
+      "tokens_s": 60737.02611671307,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    },
+    {
+      "step": 1000,
+      "tokens": 8192000,
+      "train": 2.672348937988281,
+      "valid": 2.6109044551849365,
+      "ppl": 13.611356147839617,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 134.87258050008677,
+      "tokens_s": 60738.80969449331,
+      "peak_MiB": 2383.3095703125,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time\ufffd fox stone jet h\ufffd trophy jet sort into into pan sharing order yach busy y wonderedath twig\ufffd\ufffd stone train\ufffd jewel walked working nut ride sounds ugly uglyJack bak careful coinsdeying minut careful Lisa( puddakingroom sharing snow compass puddere stream\ufffd nowhereying neighbour ear bathroom lemonomet",
+    "100": "Once upon a time, the girl said, \"Hi, I's mom't want back. She and started to take it it up his mommy and the park. The little girl named Tom said. It was very much for her friends.\nSo, \"I's mom said, \"Let't",
+    "500": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, Lily's mommy told him to go to the store. Lily asked her mommy if she could take a walk in the park. Lily was very excited and her mommy said, \"Let's",
+    "1000": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, Lily's mommy told her to go to the park. Lily asked her mom if she could go on the swing and go down the slide. Her mom said yes, and Lily put on a"
+  },
+  "best_step": 1000
+}

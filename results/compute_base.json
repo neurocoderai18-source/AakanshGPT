@@ -1,0 +1,36 @@
+{
+  "config": {
+    "layers": 6,
+    "width": 384,
+    "heads": 6,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 187,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 12318720,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 187,
+      "tokens": 1531904,
+      "train": 4.899816829253008,
+      "valid": 4.102527618408203,
+      "ppl": 60.49299773422229,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 11.206954599940218,
+      "tokens_s": 136692.26428455164,
+      "peak_MiB": 1308.615234375,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time\ufffd time Jack stupidipperipperugged bench imagination mush\u201d walking letterumb\u0007 imagination shar trust mush badlyueooided hats sl solvehy buttonshy downrobeignime icyhy nice clayhy solveus letter d grace screamedimes throw mushumbQhy knot forget naughtybody flower doesniedhy piratefter",
+    "187": "Once upon a time, the little boy named I't make her mom and saw a time, there was so happy to take it. One day, there was a big. She loved to give it.\nOne day on the sun saw a little girl. She was a time, and it was so excited."
+  },
+  "best_step": 187
+}

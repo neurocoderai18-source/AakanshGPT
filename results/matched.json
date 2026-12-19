@@ -1,0 +1,146 @@
+{
+  "config": {
+    "layers": 6,
+    "width": 384,
+    "heads": 6,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 1000,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 12318720,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 5.963622436523438,
+      "valid": 4.425058364868164,
+      "ppl": 83.51768157826893,
+      "lr": 0.0006,
+      "seconds": 6.148411500034854,
+      "tokens_s": 133237.66634607266,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.114316101074219,
+      "valid": 3.8555989265441895,
+      "ppl": 47.256911886057146,
+      "lr": 0.0005837170076121953,
+      "seconds": 12.53456429997459,
+      "tokens_s": 130710.56646167759,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 3.730337829589844,
+      "valid": 3.5195066928863525,
+      "ppl": 33.76776647503452,
+      "lr": 0.000536831999642124,
+      "seconds": 18.717899000039324,
+      "tokens_s": 131296.78710173813,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    },
+    {
+      "step": 400,
+      "tokens": 3276800,
+      "train": 3.44466552734375,
+      "valid": 3.2761011123657227,
+      "ppl": 26.472358479538222,
+      "lr": 0.000465,
+      "seconds": 24.850916599971242,
+      "tokens_s": 131858.31543951147,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    },
+    {
+      "step": 500,
+      "tokens": 4096000,
+      "train": 3.229552917480469,
+      "valid": 3.106308937072754,
+      "ppl": 22.338439458771823,
+      "lr": 0.0003768850079700712,
+      "seconds": 30.9737622999819,
+      "tokens_s": 132240.9580189228,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    },
+    {
+      "step": 600,
+      "tokens": 4915200,
+      "train": 3.1008346557617186,
+      "valid": 2.989819049835205,
+      "ppl": 19.882084499579257,
+      "lr": 0.00028311499202992885,
+      "seconds": 37.37914139998611,
+      "tokens_s": 131495.79727911638,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    },
+    {
+      "step": 700,
+      "tokens": 5734400,
+      "train": 2.995625,
+      "valid": 2.89847993850708,
+      "ppl": 18.14654053673713,
+      "lr": 0.00019500000000000008,
+      "seconds": 43.49981149996165,
+      "tokens_s": 131825.85860182534,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    },
+    {
+      "step": 800,
+      "tokens": 6553600,
+      "train": 2.9153256225585937,
+      "valid": 2.8309669494628906,
+      "ppl": 16.961854153266643,
+      "lr": 0.00012316800035787597,
+      "seconds": 49.6301717000315,
+      "tokens_s": 132048.70697628154,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    },
+    {
+      "step": 900,
+      "tokens": 7372800,
+      "train": 2.8594952392578126,
+      "valid": 2.790952682495117,
+      "ppl": 16.29653783506189,
+      "lr": 7.628299238780477e-05,
+      "seconds": 55.77367430005688,
+      "tokens_s": 132191.39840662212,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    },
+    {
+      "step": 1000,
+      "tokens": 8192000,
+      "train": 2.8359307861328125,
+      "valid": 2.762943983078003,
+      "ppl": 15.84642595468178,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 62.0791982000228,
+      "tokens_s": 131960.46723420778,
+      "peak_MiB": 1306.240234375,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time\ufffd time Jack stupidipperipperugged bench imagination mush\u201d walking letterumb\u0007 imagination shar trust mush badlyueooided hats sl solvehy buttonshy downrobeignime icyhy nice clayhy solveus letter d grace screamedimes throw mushumbQhy knot forget naughtybody flower doesniedhy piratefter",
+    "100": "Once upon a time, the bird said, I's, \"Look, \"I want to take you go of his friend.\" They have a little girl named Lily't do not know you want to the sun. He is a lot of her mommy. He knew she had many car.",
+    "500": "Once upon a time, there was a little girl named Lily. She loved to play in the store with her friends. One day, her mommy got playing and her friends came. Lily's friend, Lily was just three years old and she was so angry. Lily knew she had to help her toy to have a",
+    "1000": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park. One day, Lily's mommy told her to go to the park. Lily asked her mommy if she could take a walk in the park. Lily said yes and she couldn't have a lot of fun"
+  },
+  "best_step": 1000
+}

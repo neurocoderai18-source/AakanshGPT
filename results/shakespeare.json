@@ -1,38 +1,146 @@
 {
-  "source": [
-    "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
-    1115394,
-    "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed"
-  ],
-  "removed": 76,
-  "shakespeare": {
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "context": 256,
     "vocab": 322,
-    "train": {
-      "docs": 6432,
-      "chars": 999509,
-      "words": 184041,
-      "tokens": 1005941,
-      "bytes": 2011882,
-      "types": 66,
-      "sha256": "42f62c455cc9ad5e995c42bc5f8c1270e33723c5df6e5d95adccfc237e6863ee"
+    "dropout": 0.1
+  },
+  "steps": 1000,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "shakespeare",
+  "amp": true,
+  "params": 669056,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 4.151139526367188,
+      "valid": 2.7817115783691406,
+      "ppl": 16.14663353943007,
+      "lr": 0.0006,
+      "seconds": 1.0363624999299645,
+      "tokens_s": 790457.0071334692,
+      "peak_MiB": 340.322265625,
+      "micro": 32
     },
-    "valid": {
-      "docs": 357,
-      "chars": 53630,
-      "words": 9880,
-      "tokens": 53987,
-      "bytes": 107974,
-      "types": 64,
-      "sha256": "db95daf42930577b85adad3ca228a49274cec2f5663f48ac09b8f0af5cc85aca"
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 2.5721820068359373,
+      "valid": 2.4729437828063965,
+      "ppl": 11.857300843538834,
+      "lr": 0.0005837170076121953,
+      "seconds": 2.22610749991145,
+      "tokens_s": 735993.2079044576,
+      "peak_MiB": 340.322265625,
+      "micro": 32
     },
-    "test": {
-      "docs": 357,
-      "chars": 46883,
-      "words": 8602,
-      "tokens": 47240,
-      "bytes": 94480,
-      "types": 64,
-      "sha256": "812d52e290269fad795b52e09942336af255f642d77f4cd54636ddf93414511d"
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 2.450745086669922,
+      "valid": 2.413409948348999,
+      "ppl": 11.171992182575254,
+      "lr": 0.000536831999642124,
+      "seconds": 3.232033099979162,
+      "tokens_s": 760388.2522167997,
+      "peak_MiB": 340.322265625,
+      "micro": 32
+    },
+    {
+      "step": 400,
+      "tokens": 3276800,
+      "train": 2.4018789672851564,
+      "valid": 2.3564465045928955,
+      "ppl": 10.553383343673723,
+      "lr": 0.000465,
+      "seconds": 4.369943799916655,
+      "tokens_s": 749849.4603208619,
+      "peak_MiB": 340.322265625,
+      "micro": 32
+    },
+    {
+      "step": 500,
+      "tokens": 4096000,
+      "train": 2.3532159423828123,
+      "valid": 2.300971031188965,
+      "ppl": 9.983872400921328,
+      "lr": 0.0003768850079700712,
+      "seconds": 5.4281731999944896,
+      "tokens_s": 754581.6703129808,
+      "peak_MiB": 340.322265625,
+      "micro": 32
+    },
+    {
+      "step": 600,
+      "tokens": 4915200,
+      "train": 2.293275146484375,
+      "valid": 2.23764705657959,
+      "ppl": 9.371255292362969,
+      "lr": 0.00028311499202992885,
+      "seconds": 6.6501821000128984,
+      "tokens_s": 739107.5802255801,
+      "peak_MiB": 340.322265625,
+      "micro": 32
+    },
+    {
+      "step": 700,
+      "tokens": 5734400,
+      "train": 2.250948791503906,
+      "valid": 2.201601505279541,
+      "ppl": 9.039478686146122,
+      "lr": 0.00019500000000000008,
+      "seconds": 7.6453083999222144,
+      "tokens_s": 750054.7656204874,
+      "peak_MiB": 340.322265625,
+      "micro": 32
+    },
+    {
+      "step": 800,
+      "tokens": 6553600,
+      "train": 2.217939453125,
+      "valid": 2.175611972808838,
+      "ppl": 8.807573468733363,
+      "lr": 0.00012316800035787597,
+      "seconds": 8.654077299986966,
+      "tokens_s": 757284.6616484313,
+      "peak_MiB": 340.322265625,
+      "micro": 32
+    },
+    {
+      "step": 900,
+      "tokens": 7372800,
+      "train": 2.193772277832031,
+      "valid": 2.15556001663208,
+      "ppl": 8.632723294154866,
+      "lr": 7.628299238780477e-05,
+      "seconds": 9.643815199960954,
+      "tokens_s": 764510.7094161086,
+      "peak_MiB": 340.322265625,
+      "micro": 32
+    },
+    {
+      "step": 1000,
+      "tokens": 8192000,
+      "train": 2.1812699890136718,
+      "valid": 2.1418213844299316,
+      "ppl": 8.51493247900232,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 10.73845349997282,
+      "tokens_s": 762865.9005713192,
+      "peak_MiB": 340.322265625,
+      "micro": 32
     }
-  }
+  ],
+  "samples": {
+    "0": "Once upon a time\ufffd&\tx\ufffdu\ufffdj\ufffd4P(S\ufffdu\u0005\ufffdB&K\ufffd\u0012ii\ufffdm\ufffd\ufffds\ufffdoBSm\u001bTB\ufffdV\u001f(\ufffdc\ufffd\ufffdJ\u0016m\ufffdixK&\ufffdo\ufffd>\ufffdcB",
+    "100": "Once upon a time he hit b toouur t brosimwatone e th yor there e maamereat t",
+    "500": "Once upon a time: mar the I ous he.\nWhir wat de wo wher dow tepe my merit\nDe",
+    "1000": "Once upon a time: mare so I o shat.\nWhir wat de wour you by toue my mure.\nDi"
+  },
+  "best_step": 1000
 }

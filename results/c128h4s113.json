@@ -1,0 +1,98 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "context": 128,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 300,
+  "batch": 8192,
+  "seed": 113,
+  "tag": "bpe",
+  "amp": true,
+  "params": 1135744,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 50,
+      "tokens": 409600,
+      "train": 7.2797613525390625,
+      "valid": 6.037845611572266,
+      "ppl": 418.9893959355898,
+      "lr": 0.0005927221150565523,
+      "seconds": 0.6618029000237584,
+      "tokens_s": 618915.3900433128,
+      "peak_MiB": 711.369140625,
+      "micro": 64
+    },
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 5.541201171875,
+      "valid": 5.032760143280029,
+      "ppl": 153.35571281098476,
+      "lr": 0.0005152852422245581,
+      "seconds": 1.549438099958934,
+      "tokens_s": 528707.79414919,
+      "peak_MiB": 711.369140625,
+      "micro": 64
+    },
+    {
+      "step": 150,
+      "tokens": 1228800,
+      "train": 4.798855895996094,
+      "valid": 4.564659118652344,
+      "ppl": 96.02985365062798,
+      "lr": 0.0003768850079700712,
+      "seconds": 2.2351244000019506,
+      "tokens_s": 549768.0576521502,
+      "peak_MiB": 711.369140625,
+      "micro": 64
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.493214111328125,
+      "valid": 4.399433135986328,
+      "ppl": 81.40471018266693,
+      "lr": 0.00022305846316942766,
+      "seconds": 3.0786136999959126,
+      "tokens_s": 532187.5881999015,
+      "peak_MiB": 711.369140625,
+      "micro": 64
+    },
+    {
+      "step": 250,
+      "tokens": 2048000,
+      "train": 4.398431091308594,
+      "valid": 4.326728820800781,
+      "ppl": 75.69626508119407,
+      "lr": 0.00010441829091850711,
+      "seconds": 3.7693094999995083,
+      "tokens_s": 543335.589714845,
+      "peak_MiB": 711.369140625,
+      "micro": 64
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 4.341716918945313,
+      "valid": 4.29195499420166,
+      "ppl": 73.10925705238337,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 4.4858772999141365,
+      "tokens_s": 547852.70208952,
+      "peak_MiB": 711.369140625,
+      "micro": 64
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time juicy pret brother St cream juice fightingves wentiable pain walkingMia faceener dustnniced stacked dinnerings foot morelooidge Gra road tag raced goal clown toys crazy dinma pret coll little allig going sick clown tightly ClOnce balloons gaveosaur grand cryst took comMama dark dark mysterious clown excitedlyag",
+    "50": "Once upon a time he the happy said a day the', \" the the \" was in is. you and there his the big it the day for ands they you. She time and and to with time to thet for her of of her not. is. he with and time it, time \" a",
+    "150": "Once upon a time, the girl. She saw the little, \"Look, \"I's. He was a big box. They wanted to the toy and they would be toys. It was very happy. She saw a time to play at her mommy. He was a time, \"I's. He",
+    "300": "Once upon a time, the girl named a big dog. The boy could help. He loved to take you and started to take it it up. One day, they would be toys and asked her mom smiled. She saw a time to play with her mommy. He was a time, \"I's mom."
+  },
+  "best_step": 300
+}

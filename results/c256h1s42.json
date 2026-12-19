@@ -1,0 +1,98 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 1,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 300,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 1152128,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 50,
+      "tokens": 409600,
+      "train": 7.280908203125,
+      "valid": 6.045807838439941,
+      "ppl": 422.3388012284016,
+      "lr": 0.0005927221150565523,
+      "seconds": 0.6718571999808773,
+      "tokens_s": 609653.3608803451,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 5.5485467529296875,
+      "valid": 5.064943313598633,
+      "ppl": 158.37146431083445,
+      "lr": 0.0005152852422245581,
+      "seconds": 1.546153699979186,
+      "tokens_s": 529830.8958617942,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 150,
+      "tokens": 1228800,
+      "train": 4.828280639648438,
+      "valid": 4.601585388183594,
+      "ppl": 99.64216199121228,
+      "lr": 0.0003768850079700712,
+      "seconds": 2.2531159999780357,
+      "tokens_s": 545378.0453434172,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.538566284179687,
+      "valid": 4.436679840087891,
+      "ppl": 84.49394205090516,
+      "lr": 0.00022305846316942766,
+      "seconds": 3.116413400042802,
+      "tokens_s": 525732.5616612666,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 250,
+      "tokens": 2048000,
+      "train": 4.41270751953125,
+      "valid": 4.368018627166748,
+      "ppl": 78.8871718489085,
+      "lr": 0.00010441829091850711,
+      "seconds": 3.8170266000088304,
+      "tokens_s": 536543.2873837615,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 4.380294189453125,
+      "valid": 4.338172435760498,
+      "ppl": 76.56747940574604,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 4.5310086000245064,
+      "tokens_s": 542395.7924040814,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time tow shirt cards cards Rex gathered restless en agreed\ufffd woreUn doingce cards Tom himself Ella butter cars Rex running idelly;ugar clown\ufffd tast\ufffd amlease books polish hope hope kick but deaf picturesirptime\ufffdSpimb sharpons mugS anc hive forever bak yog name rel goose horn Kitty wore",
+    "50": "Once upon a time a the happy said a day happy', so. She \" was in were very but and of his a big it the day for ands they day.''. and very with time to thet for her of of her not. and. she with said time was, time \" a",
+    "150": "Once upon a time, the happy. She saw the little, \"Look, \"I's. He was so sad, it was so excited for a time, \"We's up and said.\nOne day,\nLily saw a time, \"Ben.\n\"\"I have a time, a",
+    "300": "Once upon a time, the girl said, I's, \"Look, \"I's very excited and said, but it was a big man and the park. The little girl named Tom said. It's mommy is a big dog. They did not. He had a time, \"Let't"
+  },
+  "best_step": 300
+}

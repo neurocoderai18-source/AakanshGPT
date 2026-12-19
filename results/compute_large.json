@@ -1,0 +1,36 @@
+{
+  "config": {
+    "layers": 9,
+    "width": 512,
+    "heads": 8,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 75,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 30600704,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 75,
+      "tokens": 614400,
+      "train": 5.8093168131510415,
+      "valid": 5.098133087158203,
+      "ppl": 163.7159783550216,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 9.86298600002192,
+      "tokens_s": 62293.508274130625,
+      "peak_MiB": 2241.853515625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time\ufffd fox stone jet h\ufffd trophy jet sort into into pan sharing order yach busy y wonderedath twig\ufffd\ufffd stone train\ufffd jewel walked working nut ride sounds ugly uglyJack bak careful coinsdeying minut careful Lisa( puddakingroom sharing snow compass puddere stream\ufffd nowhereying neighbour ear bathroom lemonomet",
+    "75": "Once upon a time, the happy. She day, she, \" could a little he loved to very they had there was a big it to day for a little they day. She't a very but the little the have was a friends.\n not happy and he was so happy."
+  },
+  "best_step": 75
+}

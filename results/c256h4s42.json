@@ -1,0 +1,98 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 300,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 1152128,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 50,
+      "tokens": 409600,
+      "train": 7.281363525390625,
+      "valid": 6.046899318695068,
+      "ppl": 422.8000273547321,
+      "lr": 0.0005927221150565523,
+      "seconds": 0.690603099996224,
+      "tokens_s": 593104.7804480453,
+      "peak_MiB": 707.31982421875,
+      "micro": 32
+    },
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 5.556151123046875,
+      "valid": 5.078045845031738,
+      "ppl": 160.46018528426836,
+      "lr": 0.0005152852422245581,
+      "seconds": 1.5894086000043899,
+      "tokens_s": 515411.83305396576,
+      "peak_MiB": 707.31982421875,
+      "micro": 32
+    },
+    {
+      "step": 150,
+      "tokens": 1228800,
+      "train": 4.836583251953125,
+      "valid": 4.606112480163574,
+      "ppl": 100.0942738274119,
+      "lr": 0.0003768850079700712,
+      "seconds": 2.2992781000211835,
+      "tokens_s": 534428.6104358925,
+      "peak_MiB": 707.31982421875,
+      "micro": 32
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.542651977539062,
+      "valid": 4.43997049331665,
+      "ppl": 84.7724402833721,
+      "lr": 0.00022305846316942766,
+      "seconds": 3.1653386000543833,
+      "tokens_s": 517606.5524149141,
+      "peak_MiB": 707.31982421875,
+      "micro": 32
+    },
+    {
+      "step": 250,
+      "tokens": 2048000,
+      "train": 4.416092529296875,
+      "valid": 4.3709797859191895,
+      "ppl": 79.12111548946986,
+      "lr": 0.00010441829091850711,
+      "seconds": 3.8809509000275284,
+      "tokens_s": 527705.7228385634,
+      "peak_MiB": 707.31982421875,
+      "micro": 32
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 4.3834375,
+      "valid": 4.341218948364258,
+      "ppl": 76.80109887843795,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 4.601474700029939,
+      "tokens_s": 534089.6473871756,
+      "peak_MiB": 707.31982421875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time itchftereet forward forward restless restless name agreed watched f pray seen Waser ducks Jane Ella butter butter avo norm biglly; competit opened\u0006 pushing boss trumpetave needed different hope hope kick differentV pictures Marytime\ufffdmore camerabow pr trumpetS anc hivepeci slowJ name rel shout teacher norm f",
+    "50": "Once upon a time a the happy said a day you', so. She \" was in were very but and there his had it it the day with! They they you.''. and very with. to thet for her of was her not. He.The with said, was, time \" a",
+    "150": "Once upon a time, the happy. She saw the little, \"Look, \"I's. He was so sad, it was so excited for a little girl. The toys. It was very so happy to the garden. They saw a time, \"Ben.\n\"\"I have a time, a",
+    "300": "Once upon a time, the girl said, I's, \"Look, \"I's. He was so sad, I are the sun with her mom and said. She't give it. It's you for her friends.\nSo, \"I's mom said, \"Let't"
+  },
+  "best_step": 300
+}

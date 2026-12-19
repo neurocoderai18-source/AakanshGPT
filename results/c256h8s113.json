@@ -1,0 +1,98 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 8,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 300,
+  "batch": 8192,
+  "seed": 113,
+  "tag": "bpe",
+  "amp": true,
+  "params": 1152128,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 50,
+      "tokens": 409600,
+      "train": 7.2791595458984375,
+      "valid": 6.069105625152588,
+      "ppl": 432.29387585635146,
+      "lr": 0.0005927221150565523,
+      "seconds": 0.7252753999782726,
+      "tokens_s": 564750.9897788765,
+      "peak_MiB": 712.08984375,
+      "micro": 32
+    },
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 5.59094482421875,
+      "valid": 5.097413539886475,
+      "ppl": 163.59821934112728,
+      "lr": 0.0005152852422245581,
+      "seconds": 1.651524699991569,
+      "tokens_s": 496026.48994845914,
+      "peak_MiB": 712.08984375,
+      "micro": 32
+    },
+    {
+      "step": 150,
+      "tokens": 1228800,
+      "train": 4.864530029296875,
+      "valid": 4.614259719848633,
+      "ppl": 100.91309691206914,
+      "lr": 0.0003768850079700712,
+      "seconds": 2.423567899968475,
+      "tokens_s": 507021.0741840506,
+      "peak_MiB": 712.08984375,
+      "micro": 32
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.550546875,
+      "valid": 4.4425764083862305,
+      "ppl": 84.99363814924189,
+      "lr": 0.00022305846316942766,
+      "seconds": 3.3437255999306217,
+      "tokens_s": 489992.36062731786,
+      "peak_MiB": 712.08984375,
+      "micro": 32
+    },
+    {
+      "step": 250,
+      "tokens": 2048000,
+      "train": 4.442752990722656,
+      "valid": 4.373096466064453,
+      "ppl": 79.28876695336545,
+      "lr": 0.00010441829091850711,
+      "seconds": 4.102428099955432,
+      "tokens_s": 499216.54934604437,
+      "peak_MiB": 712.08984375,
+      "micro": 32
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 4.395635375976562,
+      "valid": 4.341870307922363,
+      "ppl": 76.85114030397659,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 4.870789599954151,
+      "tokens_s": 504558.85017557186,
+      "peak_MiB": 712.08984375,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time rob wealthy al excite mov any$ en purseOw duck pantsisp lift father flower\ufffd veil woke wokeidfter gor regular Lola amazingors excite mel gave A bouncedHow toast res number farub nam\ufffd rolling6 shellton prot cirigerara bottom broccoli grapesighed Bill fridgeumpy lift air or hears grown",
+    "50": "Once upon a time he the happy said a day the' The so. mom \" was in she. her and there his the it it the day for and the they you.'' It and very with. to thet for her of day her he. and. she with and said was, the said a",
+    "150": "Once upon a time, the girl said, I's, \"Look, \"I's. He and his room. I it.\" He saw a little girl. The toys. It was very happy. She saw a time to play at her mommy. He was a time, \"I, \"You'",
+    "300": "Once upon a time, the girl said, I't make her mom, \"I's. He was so sad, I are not excited for a little girl. The toys. It was very happy. She saw a time to play with her mommy. He was a time, \"I's mom."
+  },
+  "best_step": 300
+}

@@ -1,0 +1,98 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 1,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 300,
+  "batch": 8192,
+  "seed": 71,
+  "tag": "bpe",
+  "amp": true,
+  "params": 1152128,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 50,
+      "tokens": 409600,
+      "train": 7.238486328125,
+      "valid": 6.012338161468506,
+      "ppl": 408.43719679652,
+      "lr": 0.0005927221150565523,
+      "seconds": 0.6873996999347582,
+      "tokens_s": 595868.7500720113,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 100,
+      "tokens": 819200,
+      "train": 5.508095092773438,
+      "valid": 5.022762775421143,
+      "ppl": 151.83019761098004,
+      "lr": 0.0005152852422245581,
+      "seconds": 1.5823305000085384,
+      "tokens_s": 517717.37952063716,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 150,
+      "tokens": 1228800,
+      "train": 4.8043521118164065,
+      "valid": 4.576087474822998,
+      "ppl": 97.13361208017429,
+      "lr": 0.0003768850079700712,
+      "seconds": 2.3113398000132293,
+      "tokens_s": 531639.7009184746,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 200,
+      "tokens": 1638400,
+      "train": 4.522619323730469,
+      "valid": 4.413521766662598,
+      "ppl": 82.5597081450826,
+      "lr": 0.00022305846316942766,
+      "seconds": 3.200831299996935,
+      "tokens_s": 511867.0265445008,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 250,
+      "tokens": 2048000,
+      "train": 4.402867431640625,
+      "valid": 4.346046447753906,
+      "ppl": 77.17275249342342,
+      "lr": 0.00010441829091850711,
+      "seconds": 3.9370812999550253,
+      "tokens_s": 520182.2985020388,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    },
+    {
+      "step": 300,
+      "tokens": 2457600,
+      "train": 4.360302429199219,
+      "valid": 4.314423561096191,
+      "ppl": 74.77051038807011,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 4.651327400002629,
+      "tokens_s": 528365.300623347,
+      "peak_MiB": 720.0556640625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time\ufffdant underst esbin anxiousckJoimal rainbow holid answ sol painting\ufffd sleeping lip star tray inv powier cage collect order sleeping\ufffdXXuddy eye rice button button happ tiger led sortittens sleeping by 3 played oasis pretended bossve prin restless strealsosikes dolp angimed pictures tricks blueter",
+    "50": "Once upon a time he the happy said a day you', so. She \" was in she. but and there his the big it the day for and the they you.' but and and said with little to thet for her of of her he. He. she with have, to, time \" a",
+    "150": "Once upon a time, the happy. She saw the little time, the sky. He loved to take her and started to take it was a excited for the little girl. The little girl named he wanted to the sun. The girl were friends.\nSo, \"I's mom said, \"Let't",
+    "300": "Once upon a time, the girl said, I's, \"Look, \"I's. He was a big box. They wanted to be better.\nThe little girl named \"You's time, \"We is a big dog. They did not. He had many time, \"Let't"
+  },
+  "best_step": 300
+}

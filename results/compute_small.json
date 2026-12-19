@@ -1,0 +1,36 @@
+{
+  "config": {
+    "layers": 5,
+    "width": 256,
+    "heads": 4,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 455,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 5063424,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 455,
+      "tokens": 3727360,
+      "train": 4.369183014251374,
+      "valid": 3.658393383026123,
+      "ppl": 38.79895770619948,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 13.542905100039206,
+      "tokens_s": 275226.0296049191,
+      "peak_MiB": 902.79345703125,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a timeittens hadirt practittens missingHi seed frightenedPMeoup scare frightened WeHi wandered land ser movedisterakingict tools gearetterpper backpackAlice land We stared press orangeittens mir mark moderittensetterepend\ufffd orange langu refused gro pack Bearso deafls mark complet ending embarrassed mir mir wantedane nosy",
+    "455": "Once upon a time, there was a little girl named Lily. She loved to play with her parents. She was so sad and she asked her. She looked at her mom. She had fun and said, \"Thank you have to her friends. I have to help. Come with my name to be safe.\"\n"
+  },
+  "best_step": 455
+}

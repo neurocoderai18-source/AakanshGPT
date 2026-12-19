@@ -1,0 +1,36 @@
+{
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1
+  },
+  "steps": 2000,
+  "batch": 8192,
+  "seed": 42,
+  "tag": "bpe",
+  "amp": true,
+  "params": 1152128,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "history": [
+    {
+      "step": 2000,
+      "tokens": 16384000,
+      "train": 3.81779443359375,
+      "valid": 3.0866682529449463,
+      "ppl": 21.903977754283776,
+      "lr": 6.0000000000000015e-05,
+      "seconds": 27.245375799946487,
+      "tokens_s": 601349.7527177504,
+      "peak_MiB": 564.24853515625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "0": "Once upon a time itchftereet forward forward restless restless name agreed watched f pray seen Waser ducks Jane Ella butter butter avo norm biglly; competit opened\u0006 pushing boss trumpetave needed different hope hope kick differentV pictures Marytime\ufffdmore camerabow pr trumpetS anc hivepeci slowJ name rel shout teacher norm f",
+    "2000": "Once upon a time, there was a little girl named Lily. She loved to play in the store. One day, Lily's mommy went to the toy car and came to the slide. She tried to climb the door and the car. Her mom was happy and started to laugh. \nAt the end of"
+  },
+  "best_step": 2000
+}

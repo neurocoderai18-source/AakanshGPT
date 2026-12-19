@@ -1,0 +1,2032 @@
+[
+  {
+    "method": "Greedy",
+    "seed": 42,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, scary dog. The dog was barking and running around. Lily was scared and didn't know what to do.\nSuddenly, she saw a man walking towards her. He was a kind man who helped her. He said, \"Don't worry, I'll help you.\" He picked up Lily and brought her to the doctor.",
+    "words": 73,
+    "distinct1": 0.726027397260274,
+    "repeat3": 0.014084507042253502,
+    "top": [
+      [
+        ",",
+        1.0
+      ],
+      [
+        "\n",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Greedy",
+    "seed": 71,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, scary dog. The dog was barking and running around. Lily was scared and didn't know what to do.\nSuddenly, she saw a man walking towards her. He was a kind man who helped her. He said, \"Don't worry, I'll help you.\" He picked up Lily and brought her to the doctor.",
+    "words": 73,
+    "distinct1": 0.726027397260274,
+    "repeat3": 0.014084507042253502,
+    "top": [
+      [
+        ",",
+        1.0
+      ],
+      [
+        "\n",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Greedy",
+    "seed": 113,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, scary dog. The dog was barking and running around. Lily was scared and didn't know what to do.\nSuddenly, she saw a man walking towards her. He was a kind man who helped her. He said, \"Don't worry, I'll help you.\" He picked up Lily and brought her to the doctor.",
+    "words": 73,
+    "distinct1": 0.726027397260274,
+    "repeat3": 0.014084507042253502,
+    "top": [
+      [
+        ",",
+        1.0
+      ],
+      [
+        "\n",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Greedy",
+    "seed": 202,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, scary dog. The dog was barking and running around. Lily was scared and didn't know what to do.\nSuddenly, she saw a man walking towards her. He was a kind man who helped her. He said, \"Don't worry, I'll help you.\" He picked up Lily and brought her to the doctor.",
+    "words": 73,
+    "distinct1": 0.726027397260274,
+    "repeat3": 0.014084507042253502,
+    "top": [
+      [
+        ",",
+        1.0
+      ],
+      [
+        "\n",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Greedy",
+    "seed": 333,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, scary dog. The dog was barking and running around. Lily was scared and didn't know what to do.\nSuddenly, she saw a man walking towards her. He was a kind man who helped her. He said, \"Don't worry, I'll help you.\" He picked up Lily and brought her to the doctor.",
+    "words": 73,
+    "distinct1": 0.726027397260274,
+    "repeat3": 0.014084507042253502,
+    "top": [
+      [
+        ",",
+        1.0
+      ],
+      [
+        "\n",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "T 0.3",
+    "seed": 42,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, she saw a big, scary dog. The dog was barking and growling. Lily was scared and didn't know what to do.\nShe ran to her mom and told her about the dog. Her mom hugged her and said, \"Don't worry, Lily. The dog is just a friendly dog. He just wants to play.\"\nLily felt better",
+    "words": 74,
+    "distinct1": 0.6621621621621622,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.9921644926071167
+      ],
+      [
+        " there",
+        0.007835496217012405
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "T 0.3",
+    "seed": 71,
+    "text": ", there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, shiny rock on the ground. She picked it up and showed it to her mom.\n\"Look, Mommy! I found a rock!\" she said.\nHer mom smiled and said, \"That's a very nice rock, Lily. But remember to always keep it safe so it wouldn't get lost.\"\nLily nodded and continued to",
+    "words": 73,
+    "distinct1": 0.7671232876712328,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.9921644926071167
+      ],
+      [
+        " there",
+        0.007835496217012405
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "T 0.3",
+    "seed": 113,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park with her friends. One day, Lily and her friends were playing hide and seek. Lily was hiding behind a big tree when she heard a loud noise. She looked up and saw a big bird flying in the sky. She was scared and ran to her mom.\nHer mom told her not to worry and that the bird was just looking for a safe place to hide. Lily felt safe and",
+    "words": 87,
+    "distinct1": 0.6551724137931034,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.9921644926071167
+      ],
+      [
+        " there",
+        0.007835496217012405
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "T 0.3",
+    "seed": 202,
+    "text": ", there was a little girl named Lily. She loved to play outside and explore the world around her. One day, she went on a walk and saw a big, scary monster. She was scared and didn't know what to do.\nSuddenly, she heard a voice. It was a friendly dog who had come to rescue her. The dog was very friendly and gave Lily a big hug. Lily felt happy and safe with the dog.\nFrom that day on,",
+    "words": 80,
+    "distinct1": 0.7125,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.9921644926071167
+      ],
+      [
+        " there",
+        0.007835496217012405
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "T 0.3",
+    "seed": 333,
+    "text": ", there was a little girl named Lily. She loved to play outside in the sunshine. One day, she saw a big, fluffy cloud in the sky. It was so pretty! \nLily wanted to touch the cloud, but her mom said, \"No, Lily. It might be dangerous.\" \nLily was sad, but she listened to her mom. She went outside and saw the cloud. It was so big and pretty. She wanted to touch it, but",
+    "words": 75,
+    "distinct1": 0.6266666666666667,
+    "repeat3": 0.0273972602739726,
+    "top": [
+      [
+        ",",
+        0.9921644926071167
+      ],
+      [
+        " there",
+        0.007835496217012405
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "T 0.7",
+    "seed": 42,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, while she was playing, she saw a big, scary dog. The dog looked scary and Lily knew she had to be careful.\nShe ran back to her mom and dad, who were all scared. Her mom and dad told her not to worry, but Lily felt safe and happy again. She felt safe and happy again.\nAfter playing, Lily's mom and",
+    "words": 79,
+    "distinct1": 0.6582278481012658,
+    "repeat3": 0.051948051948051965,
+    "top": [
+      [
+        ",",
+        0.8883451819419861
+      ],
+      [
+        " there",
+        0.11155863851308823
+      ],
+      [
+        " a",
+        4.42545315308962e-05
+      ],
+      [
+        " in",
+        4.381798498798162e-05
+      ],
+      [
+        " upon",
+        2.8211925382493064e-06
+      ],
+      [
+        " two",
+        1.8656762676982908e-06
+      ],
+      [
+        ".",
+        4.1324526023345243e-07
+      ],
+      [
+        " the",
+        3.0922907967578794e-07
+      ],
+      [
+        " on",
+        2.845669939688378e-07
+      ],
+      [
+        " it",
+        2.7638287747322465e-07
+      ],
+      [
+        " they",
+        2.5320801455563924e-07
+      ],
+      [
+        " an",
+        1.7615947456306458e-07
+      ]
+    ]
+  },
+  {
+    "method": "T 0.7",
+    "seed": 71,
+    "text": ", there was a boy named Timmy. Timmy loved to play with his toy cars and trucks. One day, Timmy's mom asked him to help her add some water to the bucket. Timmy was happy to help his mom and went to get the water.\nAs Timmy was pouring water in the bucket, he saw a big puddle. The puddle was so big, it looked like a big puddle. Timmy didn't know what to do, but he wanted to help",
+    "words": 80,
+    "distinct1": 0.675,
+    "repeat3": 0.012820512820512775,
+    "top": [
+      [
+        ",",
+        0.8883451819419861
+      ],
+      [
+        " there",
+        0.11155863851308823
+      ],
+      [
+        " a",
+        4.42545315308962e-05
+      ],
+      [
+        " in",
+        4.381798498798162e-05
+      ],
+      [
+        " upon",
+        2.8211925382493064e-06
+      ],
+      [
+        " two",
+        1.8656762676982908e-06
+      ],
+      [
+        ".",
+        4.1324526023345243e-07
+      ],
+      [
+        " the",
+        3.0922907967578794e-07
+      ],
+      [
+        " on",
+        2.845669939688378e-07
+      ],
+      [
+        " it",
+        2.7638287747322465e-07
+      ],
+      [
+        " they",
+        2.5320801455563924e-07
+      ],
+      [
+        " an",
+        1.7615947456306458e-07
+      ]
+    ]
+  },
+  {
+    "method": "T 0.7",
+    "seed": 113,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park with her friends. One day, Lily and her friends decided to play catch with the ball. They threw the ball high in the air, but the ball went too far and got stuck in a tree. \nLily's friend, Timmy, saw what happened and came over to help. \"Don't worry, we can help you,\" he said. \"We'll try to",
+    "words": 74,
+    "distinct1": 0.7837837837837838,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.8883451819419861
+      ],
+      [
+        " there",
+        0.11155863851308823
+      ],
+      [
+        " a",
+        4.42545315308962e-05
+      ],
+      [
+        " in",
+        4.381798498798162e-05
+      ],
+      [
+        " upon",
+        2.8211925382493064e-06
+      ],
+      [
+        " two",
+        1.8656762676982908e-06
+      ],
+      [
+        ".",
+        4.1324526023345243e-07
+      ],
+      [
+        " the",
+        3.0922907967578794e-07
+      ],
+      [
+        " on",
+        2.845669939688378e-07
+      ],
+      [
+        " it",
+        2.7638287747322465e-07
+      ],
+      [
+        " they",
+        2.5320801455563924e-07
+      ],
+      [
+        " an",
+        1.7615947456306458e-07
+      ]
+    ]
+  },
+  {
+    "method": "T 0.7",
+    "seed": 202,
+    "text": ", there was a little girl named Lily. She loved to wear her favorite pink dress every day. But one day, her mom said she had to go to work in her room. Lily was sad because she wanted to wear her pink dress.\nAs her mom went to work, Lily saw a big, red balloon. She wanted to play with it, but her mom said no. Lily felt sad, but then she remembered that she would wear her pink dress. So,",
+    "words": 82,
+    "distinct1": 0.6219512195121951,
+    "repeat3": 0.0625,
+    "top": [
+      [
+        ",",
+        0.8883451819419861
+      ],
+      [
+        " there",
+        0.11155863851308823
+      ],
+      [
+        " a",
+        4.42545315308962e-05
+      ],
+      [
+        " in",
+        4.381798498798162e-05
+      ],
+      [
+        " upon",
+        2.8211925382493064e-06
+      ],
+      [
+        " two",
+        1.8656762676982908e-06
+      ],
+      [
+        ".",
+        4.1324526023345243e-07
+      ],
+      [
+        " the",
+        3.0922907967578794e-07
+      ],
+      [
+        " on",
+        2.845669939688378e-07
+      ],
+      [
+        " it",
+        2.7638287747322465e-07
+      ],
+      [
+        " they",
+        2.5320801455563924e-07
+      ],
+      [
+        " an",
+        1.7615947456306458e-07
+      ]
+    ]
+  },
+  {
+    "method": "T 0.7",
+    "seed": 333,
+    "text": ", there was a little girl named Lily. She loved to play with her toys and go on adventures. One day, Lily's mom took her to the park to play. Lily saw a big, colorful swing and wanted to play on it.\nLily asked her mom if she could go on the swing, but her mom said no because it was too high. Lily didn't understand why she couldn't go on the swing, but she knew it was important to",
+    "words": 80,
+    "distinct1": 0.6375,
+    "repeat3": 0.038461538461538436,
+    "top": [
+      [
+        ",",
+        0.8883451819419861
+      ],
+      [
+        " there",
+        0.11155863851308823
+      ],
+      [
+        " a",
+        4.42545315308962e-05
+      ],
+      [
+        " in",
+        4.381798498798162e-05
+      ],
+      [
+        " upon",
+        2.8211925382493064e-06
+      ],
+      [
+        " two",
+        1.8656762676982908e-06
+      ],
+      [
+        ".",
+        4.1324526023345243e-07
+      ],
+      [
+        " the",
+        3.0922907967578794e-07
+      ],
+      [
+        " on",
+        2.845669939688378e-07
+      ],
+      [
+        " it",
+        2.7638287747322465e-07
+      ],
+      [
+        " they",
+        2.5320801455563924e-07
+      ],
+      [
+        " an",
+        1.7615947456306458e-07
+      ]
+    ]
+  },
+  {
+    "method": "T 1.0",
+    "seed": 42,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, while she was playing, she saw a big rat in the park. \nLily said, \"En attack! Did you see that rat?\" \nHer mom said, \"I didn't notice, Lily. But you know, the rat was very friendly.\" \nLily said, \"That's so pretty! Can I pet",
+    "words": 62,
+    "distinct1": 0.7580645161290323,
+    "repeat3": 0.01666666666666672,
+    "top": [
+      [
+        ",",
+        0.8085187673568726
+      ],
+      [
+        " there",
+        0.18920613825321198
+      ],
+      [
+        " a",
+        0.0007867800886742771
+      ],
+      [
+        " in",
+        0.0007813391857780516
+      ],
+      [
+        " upon",
+        0.0001145475689554587
+      ],
+      [
+        " two",
+        8.575675019528717e-05
+      ],
+      [
+        ".",
+        2.9855797038180754e-05
+      ],
+      [
+        " the",
+        2.437133116472978e-05
+      ],
+      [
+        " on",
+        2.2993872335064225e-05
+      ],
+      [
+        " it",
+        2.2528945919475518e-05
+      ],
+      [
+        " they",
+        2.1189331164350733e-05
+      ],
+      [
+        " an",
+        1.6436802980024368e-05
+      ]
+    ]
+  },
+  {
+    "method": "T 1.0",
+    "seed": 71,
+    "text": ", there was a boy named Timmy. He lived with his mommy and daddy and his dog, Spot. They loved to play outside and run around. One day, they found a bucket of water in the road. They decided to spray the water at the bottom of the puddle. \nTimmy found an old rock and some spent the day making a masterpiece. He watered the puddle and giggled. His friends came to take turns spraying things too. They",
+    "words": 78,
+    "distinct1": 0.717948717948718,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.8085187673568726
+      ],
+      [
+        " there",
+        0.18920613825321198
+      ],
+      [
+        " a",
+        0.0007867800886742771
+      ],
+      [
+        " in",
+        0.0007813391857780516
+      ],
+      [
+        " upon",
+        0.0001145475689554587
+      ],
+      [
+        " two",
+        8.575675019528717e-05
+      ],
+      [
+        ".",
+        2.9855797038180754e-05
+      ],
+      [
+        " the",
+        2.437133116472978e-05
+      ],
+      [
+        " on",
+        2.2993872335064225e-05
+      ],
+      [
+        " it",
+        2.2528945919475518e-05
+      ],
+      [
+        " they",
+        2.1189331164350733e-05
+      ],
+      [
+        " an",
+        1.6436802980024368e-05
+      ]
+    ]
+  },
+  {
+    "method": "T 1.0",
+    "seed": 113,
+    "text": ", there lived a little girl named Daisy. Daisy was a very glad little girl. She had lots of rain on, so every day Daisy would always spend time there her lights to do.\nOne day, Daisy heard a gun glowing from behind the wall of her bed. She was so excited that she dropped her raincoat, and ran to peek around the body. As she was running, a beautiful shooting star came out. Daisy looked all around, grateful",
+    "words": 79,
+    "distinct1": 0.759493670886076,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.8085187673568726
+      ],
+      [
+        " there",
+        0.18920613825321198
+      ],
+      [
+        " a",
+        0.0007867800886742771
+      ],
+      [
+        " in",
+        0.0007813391857780516
+      ],
+      [
+        " upon",
+        0.0001145475689554587
+      ],
+      [
+        " two",
+        8.575675019528717e-05
+      ],
+      [
+        ".",
+        2.9855797038180754e-05
+      ],
+      [
+        " the",
+        2.437133116472978e-05
+      ],
+      [
+        " on",
+        2.2993872335064225e-05
+      ],
+      [
+        " it",
+        2.2528945919475518e-05
+      ],
+      [
+        " they",
+        2.1189331164350733e-05
+      ],
+      [
+        " an",
+        1.6436802980024368e-05
+      ]
+    ]
+  },
+  {
+    "method": "T 1.0",
+    "seed": 202,
+    "text": ", there was a little girl called Sarah. She loved to wear her graceful dress and was always wearing her favourite pink dress which she saw in the most beautiful pink. One day, while Sarah was playing outside, a big rain came down. \nSarah was scared and wanted to run, but her parents shouted, \"No! We can't stay in the rain when it rainy!\"\nBut Sarah didn't listen. She was so happy that she ran outside and",
+    "words": 77,
+    "distinct1": 0.7402597402597403,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.8085187673568726
+      ],
+      [
+        " there",
+        0.18920613825321198
+      ],
+      [
+        " a",
+        0.0007867800886742771
+      ],
+      [
+        " in",
+        0.0007813391857780516
+      ],
+      [
+        " upon",
+        0.0001145475689554587
+      ],
+      [
+        " two",
+        8.575675019528717e-05
+      ],
+      [
+        ".",
+        2.9855797038180754e-05
+      ],
+      [
+        " the",
+        2.437133116472978e-05
+      ],
+      [
+        " on",
+        2.2993872335064225e-05
+      ],
+      [
+        " it",
+        2.2528945919475518e-05
+      ],
+      [
+        " they",
+        2.1189331164350733e-05
+      ],
+      [
+        " an",
+        1.6436802980024368e-05
+      ]
+    ]
+  },
+  {
+    "method": "T 1.0",
+    "seed": 333,
+    "text": ", there was a little town. The town was very noisy and gloomy. Fox had made a lot of noise to make the town very sad.\nOne day, the people in the town appeared. They were very important and wanted to unite and be kind to everyone who were loved. Everyone was so happy that they met.\nThe town was very grateful and began to make new friends. There were lots of trees, birds, and other happy calfs",
+    "words": 78,
+    "distinct1": 0.6282051282051282,
+    "repeat3": 0.02631578947368418,
+    "top": [
+      [
+        ",",
+        0.8085187673568726
+      ],
+      [
+        " there",
+        0.18920613825321198
+      ],
+      [
+        " a",
+        0.0007867800886742771
+      ],
+      [
+        " in",
+        0.0007813391857780516
+      ],
+      [
+        " upon",
+        0.0001145475689554587
+      ],
+      [
+        " two",
+        8.575675019528717e-05
+      ],
+      [
+        ".",
+        2.9855797038180754e-05
+      ],
+      [
+        " the",
+        2.437133116472978e-05
+      ],
+      [
+        " on",
+        2.2993872335064225e-05
+      ],
+      [
+        " it",
+        2.2528945919475518e-05
+      ],
+      [
+        " they",
+        2.1189331164350733e-05
+      ],
+      [
+        " an",
+        1.6436802980024368e-05
+      ]
+    ]
+  },
+  {
+    "method": "T 1.3",
+    "seed": 42,
+    "text": ", there was a little girl named Lily. She loved to play outside in the fields and there came a big black helicopter perched on watched from the night sky. One day, Lily saw the friend attached her mommy's Daddy's recipe to use the cord to camp parties for an helicopter. \n shad- pig pouted and padm spoilely wasn't taking fur from for little 3ths",
+    "words": 64,
+    "distinct1": 0.828125,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.7396923899650574
+      ],
+      [
+        " there",
+        0.24202202260494232
+      ],
+      [
+        " a",
+        0.0035665922332555056
+      ],
+      [
+        " in",
+        0.00354760535992682
+      ],
+      [
+        " upon",
+        0.0008100454579107463
+      ],
+      [
+        " two",
+        0.00064834114164114
+      ],
+      [
+        ".",
+        0.00028794625541195273
+      ],
+      [
+        " the",
+        0.00024632251006551087
+      ],
+      [
+        " on",
+        0.00023554184008389711
+      ],
+      [
+        " it",
+        0.0002318697515875101
+      ],
+      [
+        " they",
+        0.0002211894461652264
+      ],
+      [
+        " an",
+        0.00018193577125202864
+      ]
+    ]
+  },
+  {
+    "method": "T 1.3",
+    "seed": 71,
+    "text": ", there was a boy named Timmy. He lived with his mommy and daddy and very brothers. Every day, his mommy and daddy toittyave him by adding to Three times math, they would lunch.\u201d \nF letters stayed at dad\u2019s house join new and good Cl shyor. Before long enough spent an extra brilliant day ru thunderinging against the trumpet and playing louder opera. \nHis friends marched, introducing too much,",
+    "words": 69,
+    "distinct1": 0.8840579710144928,
+    "repeat3": 0.02985074626865669,
+    "top": [
+      [
+        ",",
+        0.7396923899650574
+      ],
+      [
+        " there",
+        0.24202202260494232
+      ],
+      [
+        " a",
+        0.0035665922332555056
+      ],
+      [
+        " in",
+        0.00354760535992682
+      ],
+      [
+        " upon",
+        0.0008100454579107463
+      ],
+      [
+        " two",
+        0.00064834114164114
+      ],
+      [
+        ".",
+        0.00028794625541195273
+      ],
+      [
+        " the",
+        0.00024632251006551087
+      ],
+      [
+        " on",
+        0.00023554184008389711
+      ],
+      [
+        " it",
+        0.0002318697515875101
+      ],
+      [
+        " they",
+        0.0002211894461652264
+      ],
+      [
+        " an",
+        0.00018193577125202864
+      ]
+    ]
+  },
+  {
+    "method": "T 1.3",
+    "seed": 113,
+    "text": ", there lived a little boy named Tim. He grew up dangerous places! Every morning, he thought and thought about what to thought would be? Suddenly, he heard the lights angry elephant witch sat in front of him and, gun and quickly got out of her yard.\nTimmelled up quietly, shouting \"Lup D twirl, wake up.\" Suddenly, the lights went alive and it cawed him very scared. He scrubbled right away",
+    "words": 71,
+    "distinct1": 0.8169014084507042,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.7396923899650574
+      ],
+      [
+        " there",
+        0.24202202260494232
+      ],
+      [
+        " a",
+        0.0035665922332555056
+      ],
+      [
+        " in",
+        0.00354760535992682
+      ],
+      [
+        " upon",
+        0.0008100454579107463
+      ],
+      [
+        " two",
+        0.00064834114164114
+      ],
+      [
+        ".",
+        0.00028794625541195273
+      ],
+      [
+        " the",
+        0.00024632251006551087
+      ],
+      [
+        " on",
+        0.00023554184008389711
+      ],
+      [
+        " it",
+        0.0002318697515875101
+      ],
+      [
+        " they",
+        0.0002211894461652264
+      ],
+      [
+        " an",
+        0.00018193577125202864
+      ]
+    ]
+  },
+  {
+    "method": "T 1.3",
+    "seed": 202,
+    "text": ", there was a little girl called Sarah. Sheiest big wear Sue's beautiful blue dress. But today was rotting because she couldn't find it. She sadly barked louder and louder, when she fell - it wasn't!\nSarah Sammy feltra potato that she didn't have enough of truth. She rushed outside, rolling when it rained. As soon as she landed in theement she tripped couldn't escape. \n",
+    "words": 65,
+    "distinct1": 0.8307692307692308,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.7396923899650574
+      ],
+      [
+        " there",
+        0.24202202260494232
+      ],
+      [
+        " a",
+        0.0035665922332555056
+      ],
+      [
+        " in",
+        0.00354760535992682
+      ],
+      [
+        " upon",
+        0.0008100454579107463
+      ],
+      [
+        " two",
+        0.00064834114164114
+      ],
+      [
+        ".",
+        0.00028794625541195273
+      ],
+      [
+        " the",
+        0.00024632251006551087
+      ],
+      [
+        " on",
+        0.00023554184008389711
+      ],
+      [
+        " it",
+        0.0002318697515875101
+      ],
+      [
+        " they",
+        0.0002211894461652264
+      ],
+      [
+        " an",
+        0.00018193577125202864
+      ]
+    ]
+  },
+  {
+    "method": "T 1.3",
+    "seed": 333,
+    "text": ", there was a wise town nearo. He had noisy hair and liked and he lived far away to different places. \nOne day, while he was argaming with topumence. He didn't want toven.\nInstead, he constacions carefully? He asked the nearby atterre Sophie to face where he wanted to get there. She knew that if he keptuning whatever his brother had said, Sophie could",
+    "words": 64,
+    "distinct1": 0.796875,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.7396923899650574
+      ],
+      [
+        " there",
+        0.24202202260494232
+      ],
+      [
+        " a",
+        0.0035665922332555056
+      ],
+      [
+        " in",
+        0.00354760535992682
+      ],
+      [
+        " upon",
+        0.0008100454579107463
+      ],
+      [
+        " two",
+        0.00064834114164114
+      ],
+      [
+        ".",
+        0.00028794625541195273
+      ],
+      [
+        " the",
+        0.00024632251006551087
+      ],
+      [
+        " on",
+        0.00023554184008389711
+      ],
+      [
+        " it",
+        0.0002318697515875101
+      ],
+      [
+        " they",
+        0.0002211894461652264
+      ],
+      [
+        " an",
+        0.00018193577125202864
+      ]
+    ]
+  },
+  {
+    "method": "Top K",
+    "seed": 42,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, while she was playing, she saw a big, scary bug. It was very tall and scary. \nLily's mom came running and asked, \"What's wrong, Lily?\" \n\"I saw a scary bug on the rock,\" Lily said, feeling scared. \n\"Don't worry, Lily. You're safe,\" her mom said",
+    "words": 63,
+    "distinct1": 0.8095238095238095,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.808847963809967
+      ],
+      [
+        " there",
+        0.18928317725658417
+      ],
+      [
+        " a",
+        0.0007871004054322839
+      ],
+      [
+        " in",
+        0.0007816573488526046
+      ],
+      [
+        " upon",
+        0.00011459420784376562
+      ],
+      [
+        " two",
+        8.579166023992002e-05
+      ],
+      [
+        ".",
+        2.986795334436465e-05
+      ],
+      [
+        " the",
+        2.4381255570915528e-05
+      ],
+      [
+        " on",
+        2.3003234673524275e-05
+      ],
+      [
+        " it",
+        2.2538117264048196e-05
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Top K",
+    "seed": 71,
+    "text": ", there was a boy named Timmy. He lived with his mommy and daddy and his dog, Spot. They loved to play outside and run around. One day, they found a big tree, and Timmy wanted to climb it. His mommy and dad told him to stand on the branch, but he didn't want to. \nTimmy climbed a tree and climbed up the tree to get a safe place to hide. He felt happy because he knew the tree was safe and",
+    "words": 82,
+    "distinct1": 0.6585365853658537,
+    "repeat3": 0.012499999999999956,
+    "top": [
+      [
+        ",",
+        0.808847963809967
+      ],
+      [
+        " there",
+        0.18928317725658417
+      ],
+      [
+        " a",
+        0.0007871004054322839
+      ],
+      [
+        " in",
+        0.0007816573488526046
+      ],
+      [
+        " upon",
+        0.00011459420784376562
+      ],
+      [
+        " two",
+        8.579166023992002e-05
+      ],
+      [
+        ".",
+        2.986795334436465e-05
+      ],
+      [
+        " the",
+        2.4381255570915528e-05
+      ],
+      [
+        " on",
+        2.3003234673524275e-05
+      ],
+      [
+        " it",
+        2.2538117264048196e-05
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Top K",
+    "seed": 113,
+    "text": ", there lived a little girl named Daisy. Daisy was a very smart girl and loved to play with her friends.\nOne day, Daisy and her friends were playing in the garden. Suddenly, Daisy saw a shiny coin on the ground. She picked it up and looked around.\n\"What's in the coin?\" Daisy asked her mom.\n\"It's a coin, but it's a special treasure,\" her mom explained. \"It's a special",
+    "words": 70,
+    "distinct1": 0.7285714285714285,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.808847963809967
+      ],
+      [
+        " there",
+        0.18928317725658417
+      ],
+      [
+        " a",
+        0.0007871004054322839
+      ],
+      [
+        " in",
+        0.0007816573488526046
+      ],
+      [
+        " upon",
+        0.00011459420784376562
+      ],
+      [
+        " two",
+        8.579166023992002e-05
+      ],
+      [
+        ".",
+        2.986795334436465e-05
+      ],
+      [
+        " the",
+        2.4381255570915528e-05
+      ],
+      [
+        " on",
+        2.3003234673524275e-05
+      ],
+      [
+        " it",
+        2.2538117264048196e-05
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Top K",
+    "seed": 202,
+    "text": ", there was a little girl called Sarah. She loved to play with her dolls and had a great time. One day, Sarah saw a shiny red ball in the park. She ran over to it and asked her mum what it was. \nMum said that it was a big blue ball. Sarah wanted to play with it. She was so excited, she grabbed it and ran away with it.\nSarah's mum saw how happy he was and said, \"That",
+    "words": 80,
+    "distinct1": 0.6625,
+    "repeat3": 0.012820512820512775,
+    "top": [
+      [
+        ",",
+        0.808847963809967
+      ],
+      [
+        " there",
+        0.18928317725658417
+      ],
+      [
+        " a",
+        0.0007871004054322839
+      ],
+      [
+        " in",
+        0.0007816573488526046
+      ],
+      [
+        " upon",
+        0.00011459420784376562
+      ],
+      [
+        " two",
+        8.579166023992002e-05
+      ],
+      [
+        ".",
+        2.986795334436465e-05
+      ],
+      [
+        " the",
+        2.4381255570915528e-05
+      ],
+      [
+        " on",
+        2.3003234673524275e-05
+      ],
+      [
+        " it",
+        2.2538117264048196e-05
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Top K",
+    "seed": 333,
+    "text": ", there was a little boy named Timmy. He loved to run and play and run around. His mommy gave him a big basket and they went inside to find some food. \nAs they were running, Timmy saw a squirrel and wanted to chase it. But the squirrel was very fast and it ran away. Timmy was sad, but he knew it was time to go inside and get warm.\" \nThey walked back to Timmy's house and Timmy's mommy gave",
+    "words": 80,
+    "distinct1": 0.6625,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.808847963809967
+      ],
+      [
+        " there",
+        0.18928317725658417
+      ],
+      [
+        " a",
+        0.0007871004054322839
+      ],
+      [
+        " in",
+        0.0007816573488526046
+      ],
+      [
+        " upon",
+        0.00011459420784376562
+      ],
+      [
+        " two",
+        8.579166023992002e-05
+      ],
+      [
+        ".",
+        2.986795334436465e-05
+      ],
+      [
+        " the",
+        2.4381255570915528e-05
+      ],
+      [
+        " on",
+        2.3003234673524275e-05
+      ],
+      [
+        " it",
+        2.2538117264048196e-05
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Top P",
+    "seed": 42,
+    "text": ", there was a little girl named Lily. She loved to play outside in the park. One day, Lily's mommy told her that they were going to have a picnic and ate sandwiches. Lily was so happy! \nWhile they were playing, Lily accidentally dropped her favorite toy car. She was so sad and didn't know what to do. Her mommy explained that sometimes people need to make mistakes and they can't be able to play with them. ",
+    "words": 77,
+    "distinct1": 0.7402597402597403,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.8103623986244202
+      ],
+      [
+        " there",
+        0.18963758647441864
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Top P",
+    "seed": 71,
+    "text": ", there was a boy named Timmy. He loved to play with his toy cars and trucks. One day, Timmy's mommy told him that they were going to a festival. Timmy was so excited to see the festival.\nAs they were walking to the festival, they saw many people and a girl with beautiful dresses. Timmy's mommy said, \"I'm so happy to see you, Timmy.\" Timmy smiled and",
+    "words": 68,
+    "distinct1": 0.7058823529411765,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.8103623986244202
+      ],
+      [
+        " there",
+        0.18963758647441864
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Top P",
+    "seed": 113,
+    "text": ", there was a little girl named Lily. She loved to play outside in her backyard. One day, she found a toy bunny that she had never seen before. She picked it up and showed it to her mom.\n\"Look, Mommy! I found a bunny!\" said Lily.\n\"Yes, but be careful, it might be dangerous,\" replied her mom.\nLily carefully picked up the bunny and put it in her pocket. She continued to play with it,",
+    "words": 76,
+    "distinct1": 0.6842105263157895,
+    "repeat3": 0.0,
+    "top": [
+      [
+        ",",
+        0.8103623986244202
+      ],
+      [
+        " there",
+        0.18963758647441864
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Top P",
+    "seed": 202,
+    "text": ", there was a little girl called Sarah. She loved to wear her favourite pink dress every day.\nOne day, Sarah went to the park to play. She was very excited because she wanted to do something new. She took off her shoes and went to the playground.\nWhen Sarah got to the playground, she saw a pond. She wanted to play in it. But when she went to the pond, the water got very dirty. She quickly closed her eyes and hopped",
+    "words": 83,
+    "distinct1": 0.6385542168674698,
+    "repeat3": 0.03703703703703709,
+    "top": [
+      [
+        ",",
+        0.8103623986244202
+      ],
+      [
+        " there",
+        0.18963758647441864
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  },
+  {
+    "method": "Top P",
+    "seed": 333,
+    "text": ", there was a little boy named Timmy. He loved to run and play outside. One day, he met a boy named Tim. Tim was sad because he lost his toy car. Timmy wanted to help him find his car.\nTimmy looked around and found his toy car. It was shiny and shiny. Tim and Tim were happy. They played with the car all day long. But then, Tim's car fell down and broke. Tim was sad, but he learned",
+    "words": 80,
+    "distinct1": 0.6875,
+    "repeat3": 0.012820512820512775,
+    "top": [
+      [
+        ",",
+        0.8103623986244202
+      ],
+      [
+        " there",
+        0.18963758647441864
+      ],
+      [
+        "\t",
+        0.0
+      ],
+      [
+        "\b",
+        0.0
+      ],
+      [
+        "\u0000",
+        0.0
+      ],
+      [
+        "\u0001",
+        0.0
+      ],
+      [
+        "\u0005",
+        0.0
+      ],
+      [
+        "\u0004",
+        0.0
+      ],
+      [
+        "\u0006",
+        0.0
+      ],
+      [
+        "\u0007",
+        0.0
+      ],
+      [
+        "\u0002",
+        0.0
+      ],
+      [
+        "\u0003",
+        0.0
+      ]
+    ]
+  }
+]
