@@ -1,0 +1,68 @@
+{
+  "source": [
+    "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStories-train.txt",
+    100000000,
+    "81eb6e16a0475644a04d5ed59e678cccc8469567e08ab6c2dec7bd3ef52d30b4"
+  ],
+  "removed": 1067,
+  "char": {
+    "vocab": 340,
+    "train": {
+      "docs": 98996,
+      "chars": 87623891,
+      "words": 17242473,
+      "tokens": 87722961,
+      "bytes": 175445922,
+      "types": 110,
+      "sha256": "2487bfd7f20f8d40703f3764345db999d293418debc55e0ed65bf6a6e1ef9347"
+    },
+    "valid": {
+      "docs": 5499,
+      "chars": 4828376,
+      "words": 950413,
+      "tokens": 4833879,
+      "bytes": 9667758,
+      "types": 86,
+      "sha256": "9f32f92da32dcfbe428a4eef429764e9477962f64b0719a1cfa13c0037088196"
+    },
+    "test": {
+      "docs": 5499,
+      "chars": 4888037,
+      "words": 961006,
+      "tokens": 4893543,
+      "bytes": 9787086,
+      "types": 85,
+      "sha256": "618b4d2af1a476a7842ddfcf07fdd106df77285a501cbb52d8a255c3d3268118"
+    }
+  },
+  "bpe": {
+    "vocab": 4096,
+    "train": {
+      "docs": 98996,
+      "chars": 87623891,
+      "words": 17242473,
+      "tokens": 22305244,
+      "bytes": 44610488,
+      "types": 3896,
+      "sha256": "6a3e21bbff6998a23940fa2cc616bb0b9eddd45061e564cb177120220af7fa9c"
+    },
+    "valid": {
+      "docs": 5499,
+      "chars": 4828376,
+      "words": 950413,
+      "tokens": 1230038,
+      "bytes": 2460076,
+      "types": 3709,
+      "sha256": "6eccf11a123c8fe036a67622cd44057b704f83ec4b3f70b66fd5c13b802cab5b"
+    },
+    "test": {
+      "docs": 5499,
+      "chars": 4888037,
+      "words": 961006,
+      "tokens": 1243483,
+      "bytes": 2486966,
+      "types": 3716,
+      "sha256": "ea48bfacdfc62ad6292e10ef24d87cbf1175fdaa37e8ba8f1cef09a7d4864763"
+    }
+  }
+}

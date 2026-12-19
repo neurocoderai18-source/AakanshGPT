@@ -1,0 +1,38 @@
+{
+  "source": [
+    "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+    1115394,
+    "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed"
+  ],
+  "removed": 76,
+  "shakespeare": {
+    "vocab": 322,
+    "train": {
+      "docs": 6432,
+      "chars": 999509,
+      "words": 184041,
+      "tokens": 1005941,
+      "bytes": 2011882,
+      "types": 66,
+      "sha256": "42f62c455cc9ad5e995c42bc5f8c1270e33723c5df6e5d95adccfc237e6863ee"
+    },
+    "valid": {
+      "docs": 357,
+      "chars": 53630,
+      "words": 9880,
+      "tokens": 53987,
+      "bytes": 107974,
+      "types": 64,
+      "sha256": "db95daf42930577b85adad3ca228a49274cec2f5663f48ac09b8f0af5cc85aca"
+    },
+    "test": {
+      "docs": 357,
+      "chars": 46883,
+      "words": 8602,
+      "tokens": 47240,
+      "bytes": 94480,
+      "types": 64,
+      "sha256": "812d52e290269fad795b52e09942336af255f642d77f4cd54636ddf93414511d"
+    }
+  }
+}

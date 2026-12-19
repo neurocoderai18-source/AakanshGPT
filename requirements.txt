@@ -1,0 +1,11 @@
+torch==2.9.1
+numpy
+matplotlib
+streamlit
+plotly
+fastapi
+uvicorn
+httpx
+pytest
+reportlab
+requests

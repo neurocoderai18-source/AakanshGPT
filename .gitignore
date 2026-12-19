@@ -1,0 +1,17 @@
+.venv/
+.work/
+*.log
+*.tmp
+*.pt
+*.bin
+data/
+checkpoints/
+learning/
+portfolio/
+.env*
+__pycache__/
+.*cache/
+PROGRESS.md
+completion.md
+*.pyc
+.streamlit/secrets.toml
