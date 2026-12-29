@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "gqa",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 576,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151936,
+  "seed": 71,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "b8885921deda3a10611309af934d7a946bfb38f8b7bfb8704222a1743e6c99e5",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.0143256187438965,
+      "objective": 6.0143256187438965,
+      "valid": 4.726377487182617,
+      "ppl": 112.88589019121675,
+      "seconds": 2.228975099977106,
+      "tokens_s": 470429.66070404736,
+      "peak_mib": 1020.37353515625,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.558499813079834,
+      "objective": 4.558499813079834,
+      "valid": 4.4272027015686035,
+      "ppl": 83.6969637599962,
+      "seconds": 4.454175999970175,
+      "tokens_s": 470828.2744135037,
+      "peak_mib": 1021.1328125,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's, \"Look, \"I want to take her and started to take it.\nThe little girl named they would be so so much and said.\nOne day, the sun saw a time,"
+  },
+  "best": 256
+}

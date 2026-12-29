@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "rope",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 552,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1150200,
+  "seed": 113,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f448860c67ce0ea9597e9f01c56ddea05bf86df1d09b4cee29c04d90da8b794d",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 5.9414520263671875,
+      "objective": 5.9414520263671875,
+      "valid": 4.633323669433594,
+      "ppl": 102.85535382480745,
+      "seconds": 2.3421437999932095,
+      "tokens_s": 447699.2403297526,
+      "peak_mib": 1036.8701171875,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.429908752441406,
+      "objective": 4.429908752441406,
+      "valid": 4.277344703674316,
+      "ppl": 72.04887467632209,
+      "seconds": 4.716161599964835,
+      "tokens_s": 444673.4819298043,
+      "peak_mib": 1052.8779296875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I't make her mom, \"I want to take you and them on the big car.\"\nThey could go to the door and Ben were very very happy. She saw a time to play with her mommy"
+  },
+  "best": 256
+}

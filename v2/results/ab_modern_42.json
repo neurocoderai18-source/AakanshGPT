@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "modern",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 416,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151872,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f247e532e8630368a51e3e047f4af223863ed6d3a51331a97c36d5b9d82b565a",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.046661376953125,
+      "objective": 6.046661376953125,
+      "valid": 4.700412750244141,
+      "ppl": 109.99256254113645,
+      "seconds": 2.663416700088419,
+      "tokens_s": 393695.81183642417,
+      "peak_mib": 1052.5107421875,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.466910362243652,
+      "objective": 4.466910362243652,
+      "valid": 4.3050923347473145,
+      "ppl": 74.07605493089707,
+      "seconds": 5.336003400036134,
+      "tokens_s": 393019.23982765805,
+      "peak_mib": 1072.0185546875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said a big girl, I's mom was so so proud. He was so sad to go it up. One day, they would be much to be nice to play. She saw a time, \"I's"
+  },
+  "best": 256
+}

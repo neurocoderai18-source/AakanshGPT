@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "gqa",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 576,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151936,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f247e532e8630368a51e3e047f4af223863ed6d3a51331a97c36d5b9d82b565a",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.0405755043029785,
+      "objective": 6.0405755043029785,
+      "valid": 4.755144119262695,
+      "ppl": 116.1803957908837,
+      "seconds": 2.1678060999838635,
+      "tokens_s": 483703.77775383386,
+      "peak_mib": 1005.125,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.571532249450684,
+      "objective": 4.571532249450684,
+      "valid": 4.44677734375,
+      "ppl": 85.35144195857069,
+      "seconds": 4.386882800026797,
+      "tokens_s": 478050.6103302303,
+      "peak_mib": 1023.1328125,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's, \"Look, \"I's. He was a big box. They learned a little girl named they would be much to be a toy.\nOne day, the sun of the pond and"
+  },
+  "best": 256
+}

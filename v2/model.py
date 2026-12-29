@@ -169,14 +169,14 @@ class Attention(nn.Module):
         state = (key, v)
         n = key.size(2)
         mask = None
-        if not fast or (past is not None and (t > 1 or legacy)):
+        if not fast or (n > t and (t > 1 or legacy)):
             mask = torch.ones(t, n, device=x.device, dtype=torch.bool).tril(n - t)
         weights = None
         if fast:
             # No forbidden keys for one new query. A top-left causal mask would be wrong.
             if self.c.native_gqa and g != h:
                 y = F.scaled_dot_product_attention(
-                    q, key, v, attn_mask=mask, is_causal=past is None, enable_gqa=True
+                    q, key, v, attn_mask=mask, is_causal=n == t, enable_gqa=True
                 )
             else:
                 y = F.scaled_dot_product_attention(
@@ -184,7 +184,7 @@ class Attention(nn.Module):
                     expand_kv(key, h),
                     expand_kv(v, h),
                     attn_mask=mask,
-                    is_causal=past is None,
+                    is_causal=n == t,
                 )
         else:
             scores = q @ expand_kv(key, h).transpose(-2, -1) / math.sqrt(k)

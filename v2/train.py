@@ -72,6 +72,7 @@ def fit(
     device=DEVICE,
     batch=BATCH,
     streams=None,
+    hidden=None,
 ):
     CK.mkdir(exist_ok=True, parents=True)
     OUT.mkdir(exist_ok=True, parents=True)
@@ -82,6 +83,8 @@ def fit(
         torch.cuda.empty_cache()
         torch.cuda.reset_peak_memory_stats()
     c = config(size, variant, context)
+    if hidden is not None:
+        c.hidden = hidden
     if batch % context or 4096 % context:
         raise ValueError("Use supported context and divisible batch")
     if streams is None:
@@ -286,6 +289,27 @@ def phase(group):
     if group == "context":
         for t in (128, 256, 512, 1024):
             fit(f"ctx_{t}", "nano", "modern", context=t, steps=256, interval=128)
+    if group == "controls":
+        for t in (128, 512, 1024):
+            fit(
+                f"fixed_ctx_{t}",
+                "nano",
+                "modern",
+                context=t,
+                steps=256,
+                interval=128,
+                hidden=416,
+            )
+        for seed in (42, 71, 113):
+            fit(
+                f"fixed_gqa_{seed}",
+                "nano",
+                "gqa",
+                seed=seed,
+                steps=256,
+                interval=128,
+                hidden=512,
+            )
     if group == "flagship":
         fit("xl", "xl", "modern", steps=30720, stop=256, context=512, interval=512)
 
@@ -302,14 +326,18 @@ if __name__ == "__main__":
             "student",
             "context",
             "flagship",
+            "controls",
+            "extend-scale",
             "extend-large",
             "extend-xl",
         ],
         nargs="+",
     )
     for group in p.parse_args().phase:
-        if group == "extend-large":
-            fit("scale_large", "large", "classic", steps=12288, interval=512)
+        if group == "extend-scale":
+            for size in ("nano", "small", "large"):
+                fit("scale_" + size, size, "classic", steps=12288, interval=512)
+        elif group == "extend-large":
             fit("long_large", "large", "classic", steps=30720, interval=512)
         elif group == "extend-xl":
             fit("xl", "xl", "modern", steps=30720, context=512, interval=512)

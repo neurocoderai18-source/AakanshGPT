@@ -1,0 +1,60 @@
+{
+  "size": "small",
+  "variant": "classic",
+  "config": {
+    "layers": 5,
+    "width": 256,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 1024,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 5063424,
+  "seed": 42,
+  "steps": 128,
+  "batch": 8192,
+  "interval": 64,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "b26d5f2547d200a837c6e6f9b2d3f520e6293e2c2705ffefaff9a16e2cee9f7a",
+  "history": [
+    {
+      "step": 64,
+      "tokens": 524288,
+      "lr": 0.00037368113906924646,
+      "train": 6.115450382232666,
+      "objective": 6.115450382232666,
+      "valid": 5.062191963195801,
+      "ppl": 157.93632779970932,
+      "seconds": 2.3002726999111474,
+      "tokens_s": 227924.2804647691,
+      "peak_mib": 1012.54931640625,
+      "micro": 32
+    },
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.783283710479736,
+      "objective": 4.783283710479736,
+      "valid": 4.6010003089904785,
+      "ppl": 99.58388048678457,
+      "seconds": 4.476269299979322,
+      "tokens_s": 234252.21534478365,
+      "peak_mib": 1028.55712890625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "128": "Once upon a time, the girl said, I's, \"Look, \"You's. He was a big friend. They wanted to be too, they would be so but he was very mom. She saw a time, \"I's"
+  },
+  "best": 128
+}

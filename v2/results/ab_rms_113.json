@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "rms",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 512,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": true,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151232,
+  "seed": 113,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f448860c67ce0ea9597e9f01c56ddea05bf86df1d09b4cee29c04d90da8b794d",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.089657783508301,
+      "objective": 6.089657783508301,
+      "valid": 4.818278789520264,
+      "ppl": 123.7519042884953,
+      "seconds": 2.286053799907677,
+      "tokens_s": 458683.8682634447,
+      "peak_mib": 1034.09716796875,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.613336086273193,
+      "objective": 4.613336086273193,
+      "valid": 4.472497940063477,
+      "ppl": 87.57520763881318,
+      "seconds": 4.608581599895842,
+      "tokens_s": 455053.67639522697,
+      "peak_mib": 1050.10498046875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's, \"Look, \"I's. He was a big box. They have a little toy.\nThe little girl't not very happy. She saw a time, \"I's"
+  },
+  "best": 256
+}

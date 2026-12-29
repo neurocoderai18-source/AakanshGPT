@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "swiglu",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 344,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": false,
+    "swiglu": true,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1155728,
+  "seed": 71,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "b8885921deda3a10611309af934d7a946bfb38f8b7bfb8704222a1743e6c99e5",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.113468170166016,
+      "objective": 6.113468170166016,
+      "valid": 4.842715263366699,
+      "ppl": 126.81321595758173,
+      "seconds": 2.2585728999692947,
+      "tokens_s": 464264.8461841791,
+      "peak_mib": 1010.9248046875,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.626002788543701,
+      "objective": 4.626002788543701,
+      "valid": 4.47615385055542,
+      "ppl": 87.89596072428239,
+      "seconds": 4.554691200028174,
+      "tokens_s": 460437.80091766216,
+      "peak_mib": 1028.1826171875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I't make so happy to play with the big. He was so sad to go it up. One day, they would be toys. It was very happy. She saw a time, \"I's"
+  },
+  "best": 256
+}

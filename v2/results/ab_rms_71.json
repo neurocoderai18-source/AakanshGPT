@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "rms",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 512,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": true,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151232,
+  "seed": 71,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "b8885921deda3a10611309af934d7a946bfb38f8b7bfb8704222a1743e6c99e5",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.0325422286987305,
+      "objective": 6.0325422286987305,
+      "valid": 4.762750148773193,
+      "ppl": 117.06743646217627,
+      "seconds": 2.2953497999114916,
+      "tokens_s": 456826.23190610553,
+      "peak_mib": 1034.07763671875,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.581097602844238,
+      "objective": 4.581097602844238,
+      "valid": 4.444369316101074,
+      "ppl": 85.14616058726304,
+      "seconds": 4.611250699963421,
+      "tokens_s": 454790.2806534973,
+      "peak_mib": 1050.08544921875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's, \"Look, \"I's. He was a big box. They have a little girl named they would be so so much and said. It's you is a friends.\nSo"
+  },
+  "best": 256
+}

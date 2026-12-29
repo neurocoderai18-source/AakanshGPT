@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "rope_rms",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 552,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1149304,
+  "seed": 71,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "b8885921deda3a10611309af934d7a946bfb38f8b7bfb8704222a1743e6c99e5",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 5.997331619262695,
+      "objective": 5.997331619262695,
+      "valid": 4.688691139221191,
+      "ppl": 108.71079934814306,
+      "seconds": 2.6017278999788687,
+      "tokens_s": 403030.61669458845,
+      "peak_mib": 1052.18310546875,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.482250690460205,
+      "objective": 4.482250690460205,
+      "valid": 4.3205108642578125,
+      "ppl": 75.22704928793262,
+      "seconds": 5.262009300058708,
+      "tokens_s": 398545.85585331486,
+      "peak_mib": 1066.69091796875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's, \"Look, \"I's a little girl of his friend. They have a little girl named they would be much but he were very happy. She saw a time to play with her mommy"
+  },
+  "best": 256
+}

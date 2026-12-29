@@ -1,0 +1,60 @@
+{
+  "size": "xl",
+  "variant": "modern",
+  "config": {
+    "layers": 12,
+    "width": 576,
+    "heads": 9,
+    "kv": 3,
+    "hidden": 1808,
+    "context": 512,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 50481216,
+  "seed": 42,
+  "steps": 30720,
+  "batch": 8192,
+  "interval": 512,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "5435d1ced8ded2e93875356a16b95878ba83d3fa20e000c5823126eb3e5582d3",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.00038399999999999996,
+      "train": 5.901406764984131,
+      "objective": 5.901406764984131,
+      "valid": 4.3490166664123535,
+      "ppl": 77.40231319677613,
+      "seconds": 36.45208369998727,
+      "tokens_s": 28765.87271745912,
+      "peak_mib": 3254.29296875,
+      "micro": 8
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 0.0005999955142061957,
+      "train": 3.8033487796783447,
+      "objective": 3.8033487796783447,
+      "valid": 3.390310525894165,
+      "ppl": 29.67516574716139,
+      "seconds": 73.68547140003648,
+      "tokens_s": 28460.861553217423,
+      "peak_mib": 3269.927734375,
+      "micro": 8
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, \"Hi, I'm proud and I want to take you and I don't know what I want to go down. I'm sorry and I don't want to play with you.\"\nSo"
+  },
+  "best": 256
+}

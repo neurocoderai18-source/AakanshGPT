@@ -1,0 +1,32 @@
+{
+  "reference": 1.6332572995445227,
+  "rows": {
+    "shared": {
+      "loss": 1.6429154509718933,
+      "delta": 0.009658151427370587
+    },
+    "attention": {
+      "loss": 1.638571413415582,
+      "delta": 0.0053141138710592895
+    },
+    "feedforward": {
+      "loss": 1.6412483531497586,
+      "delta": 0.007991053605235887
+    },
+    "input_only": {
+      "loss": 1.6352887284135211,
+      "delta": 0.0020314288689984306
+    },
+    "readout_only": {
+      "loss": 1.6409591844516638,
+      "delta": 0.007701884907141077
+    }
+  },
+  "policy": {
+    "shared": "4_group",
+    "attention": "4_group",
+    "feedforward": "4_group",
+    "other": "fp32"
+  },
+  "documents": 128
+}

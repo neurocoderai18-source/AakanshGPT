@@ -1,0 +1,60 @@
+{
+  "size": "small",
+  "variant": "modern",
+  "config": {
+    "layers": 5,
+    "width": 256,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 792,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 5075712,
+  "seed": 42,
+  "steps": 128,
+  "batch": 8192,
+  "interval": 64,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "b26d5f2547d200a837c6e6f9b2d3f520e6293e2c2705ffefaff9a16e2cee9f7a",
+  "history": [
+    {
+      "step": 64,
+      "tokens": 524288,
+      "lr": 0.00037368113906924646,
+      "train": 6.326198577880859,
+      "objective": 6.326198577880859,
+      "valid": 5.418343544006348,
+      "ppl": 225.50527339350418,
+      "seconds": 3.0520357000641525,
+      "tokens_s": 171783.0495852259,
+      "peak_mib": 1189.02197265625,
+      "micro": 32
+    },
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 6.0000000000000015e-05,
+      "train": 5.048196315765381,
+      "objective": 5.048196315765381,
+      "valid": 4.797069549560547,
+      "ppl": 121.15485849082184,
+      "seconds": 6.202825000043958,
+      "tokens_s": 169048.13532423836,
+      "peak_mib": 1205.02978515625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "128": "Once upon a time, the happy said, I's, \" could happy to find in the very girl and there was a big it.\"\nThey could go day, so much to the park to play. She saw a time, \"I her not"
+  },
+  "best": 128
+}

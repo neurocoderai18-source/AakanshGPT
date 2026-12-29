@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "rms",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 512,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": true,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151232,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f247e532e8630368a51e3e047f4af223863ed6d3a51331a97c36d5b9d82b565a",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.069061279296875,
+      "objective": 6.069061279296875,
+      "valid": 4.80411958694458,
+      "ppl": 122.01202274214553,
+      "seconds": 2.2654898000182584,
+      "tokens_s": 462847.3718979221,
+      "peak_mib": 1020.892578125,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.6007184982299805,
+      "objective": 4.6007184982299805,
+      "valid": 4.470346927642822,
+      "ppl": 87.38703473312344,
+      "seconds": 4.5424219000851735,
+      "tokens_s": 461681.46555490076,
+      "peak_mib": 1036.900390625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's, \"Look, \"I's. He was so sad, I are scared. One day, they would be much to know and said.\nOne day,\nLily saw a time,"
+  },
+  "best": 256
+}

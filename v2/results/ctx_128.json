@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "modern",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 400,
+    "context": 128,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1133440,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "ba1410c5f6e7256071644dc7e7082338ae1fb2eeacca34e3d9a2a3aef72d8b57",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.166805744171143,
+      "objective": 6.166805744171143,
+      "valid": 4.8376784324646,
+      "ppl": 126.17608513973039,
+      "seconds": 2.5434867000440136,
+      "tokens_s": 412259.28171036043,
+      "peak_mib": 1237.63916015625,
+      "micro": 64
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.548611640930176,
+      "objective": 4.548611640930176,
+      "valid": 4.361767768859863,
+      "ppl": 78.39559729750022,
+      "seconds": 4.936837800079957,
+      "tokens_s": 424796.6177795095,
+      "peak_mib": 1253.64697265625,
+      "micro": 64
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's very so happy to play with the big old man and started to take it it up. One day, they would be much so much and said.\nOne day,\nLily and was so he"
+  },
+  "best": 256
+}

@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "trio",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 368,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1149856,
+  "seed": 71,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "b8885921deda3a10611309af934d7a946bfb38f8b7bfb8704222a1743e6c99e5",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.037397384643555,
+      "objective": 6.037397384643555,
+      "valid": 4.707296371459961,
+      "ppl": 110.75232162505327,
+      "seconds": 2.687254499993287,
+      "tokens_s": 390203.45858668,
+      "peak_mib": 1069.4375,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.4750518798828125,
+      "objective": 4.4750518798828125,
+      "valid": 4.297846794128418,
+      "ppl": 73.54127359552237,
+      "seconds": 5.352756700012833,
+      "tokens_s": 391789.15043812327,
+      "peak_mib": 1085.1953125,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I't make her mom to play with the store. He was so sad to go back to play with hers.\nBut he had a time, but he found a big girl named Lily.\nSo"
+  },
+  "best": 256
+}

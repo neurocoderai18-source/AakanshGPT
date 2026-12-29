@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "rope",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 552,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1150200,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f247e532e8630368a51e3e047f4af223863ed6d3a51331a97c36d5b9d82b565a",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 5.948307514190674,
+      "objective": 5.948307514190674,
+      "valid": 4.646478652954102,
+      "ppl": 104.2173532075693,
+      "seconds": 2.310836699907668,
+      "tokens_s": 453764.647256077,
+      "peak_mib": 1009.7109375,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.441668510437012,
+      "objective": 4.441668510437012,
+      "valid": 4.295135498046875,
+      "ppl": 73.34215149006425,
+      "seconds": 4.646071499912068,
+      "tokens_s": 451381.7749123514,
+      "peak_mib": 1024.96875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I't make her mom and saw a time. She loved to go to take it it up. One day, they would be much to be nice to play. She saw a time to play with her mommy"
+  },
+  "best": 256
+}

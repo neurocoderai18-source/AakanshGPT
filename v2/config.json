@@ -1,0 +1,44 @@
+{
+  "base_classic": {
+    "config": {
+      "layers": 6,
+      "width": 384,
+      "heads": 6,
+      "kv": 6,
+      "hidden": 1536,
+      "context": 256,
+      "vocab": 4096,
+      "dropout": 0.1,
+      "rope": false,
+      "rms": false,
+      "swiglu": false,
+      "bias": true,
+      "theta": 10000.0,
+      "native_gqa": false
+    },
+    "step": 12288,
+    "parameters": 12318720,
+    "tokens": 100663296
+  },
+  "base_modern": {
+    "config": {
+      "layers": 6,
+      "width": 384,
+      "heads": 6,
+      "kv": 3,
+      "hidden": 1168,
+      "context": 256,
+      "vocab": 4096,
+      "dropout": 0.1,
+      "rope": true,
+      "rms": true,
+      "swiglu": true,
+      "bias": false,
+      "theta": 10000.0,
+      "native_gqa": false
+    },
+    "step": 12288,
+    "parameters": 12305280,
+    "tokens": 100663296
+  }
+}

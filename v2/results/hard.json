@@ -1,0 +1,99 @@
+{
+  "size": "small",
+  "variant": "classic",
+  "config": {
+    "layers": 5,
+    "width": 256,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 1024,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 5063424,
+  "seed": 42,
+  "steps": 640,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "24ef10018a0fde29ffba17877161a9b5357d4bd30f49e980ca8e542d39e70cba",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0005837170076121953,
+      "train": 5.696994781494141,
+      "objective": 5.696994781494141,
+      "valid": 4.284357070922852,
+      "ppl": 72.55588343359237,
+      "seconds": 4.426988400053233,
+      "tokens_s": 236859.89328261878,
+      "peak_mib": 1390.880859375,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 0.000465,
+      "train": 4.071601867675781,
+      "objective": 4.071601867675781,
+      "valid": 3.850297212600708,
+      "ppl": 47.00703223789709,
+      "seconds": 9.098429400008172,
+      "tokens_s": 230496.04583381352,
+      "peak_mib": 1406.888671875,
+      "micro": 32
+    },
+    {
+      "step": 384,
+      "tokens": 3145728,
+      "lr": 0.0002831149920299288,
+      "train": 3.7533254623413086,
+      "objective": 3.7533254623413086,
+      "valid": 3.589447021484375,
+      "ppl": 36.21404479985737,
+      "seconds": 13.640885400003754,
+      "tokens_s": 230610.25056329073,
+      "peak_mib": 1406.888671875,
+      "micro": 32
+    },
+    {
+      "step": 512,
+      "tokens": 4194304,
+      "lr": 0.00012316800035787597,
+      "train": 3.5782926082611084,
+      "objective": 3.5782926082611084,
+      "valid": 3.4536709785461426,
+      "ppl": 31.616242084028162,
+      "seconds": 18.105488200089894,
+      "tokens_s": 231659.26008994196,
+      "peak_mib": 1406.888671875,
+      "micro": 32
+    },
+    {
+      "step": 640,
+      "tokens": 5242880,
+      "lr": 6.0000000000000015e-05,
+      "train": 3.482301712036133,
+      "objective": 3.482301712036133,
+      "valid": 3.38960599899292,
+      "ppl": 29.65426615761961,
+      "seconds": 22.585118400049396,
+      "tokens_s": 232138.69890487415,
+      "peak_mib": 1406.888671875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "640": "Once upon a time, there was a little girl named Lily. She loved to play with her toys. One day, Lily's mommy went to the toys mom came to play with her hand. They had to the garden, but she was so he"
+  },
+  "best": 640
+}

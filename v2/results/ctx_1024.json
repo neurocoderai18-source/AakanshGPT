@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "modern",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 504,
+    "context": 1024,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1253248,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "cf89e6bd847d0c7872ac0c9ec0932b3c75fbd424a2725f5827f1cb9202dda7c3",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.042041301727295,
+      "objective": 6.042041301727295,
+      "valid": 4.713804244995117,
+      "ppl": 111.47543413817915,
+      "seconds": 2.713771600043401,
+      "tokens_s": 386390.6601363321,
+      "peak_mib": 1260.30029296875,
+      "micro": 8
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.510544776916504,
+      "objective": 4.510544776916504,
+      "valid": 4.3598408699035645,
+      "ppl": 78.24468234851292,
+      "seconds": 5.450922700110823,
+      "tokens_s": 384733.39567948057,
+      "peak_mib": 1275.80810546875,
+      "micro": 8
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's, \"Look, \"I want to take you and they were a big girl named Lily. He was a time. She had a time, but he found a big time to play with her mommy"
+  },
+  "best": 256
+}

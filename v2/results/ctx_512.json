@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "modern",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 448,
+    "context": 512,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1188736,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "1424a4841f264b8987c44779d6f1810a3c1bd5bd08e8914d9b989321664a2707",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.0526018142700195,
+      "objective": 6.0526018142700195,
+      "valid": 4.7093634605407715,
+      "ppl": 110.9814933173087,
+      "seconds": 2.536151999956928,
+      "tokens_s": 413451.5596927188,
+      "peak_mib": 1249.35693359375,
+      "micro": 16
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.4957451820373535,
+      "objective": 4.4957451820373535,
+      "valid": 4.348704814910889,
+      "ppl": 77.37817893253772,
+      "seconds": 5.131922199972905,
+      "tokens_s": 408648.43976221466,
+      "peak_mib": 1265.36474609375,
+      "micro": 16
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I't make her mom to play with the big. He was so sad to go back to play with her mom.\nBut he had a time, but he found a big toy friend.\n\"No"
+  },
+  "best": 256
+}

@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "rope",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 552,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1150200,
+  "seed": 71,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "b8885921deda3a10611309af934d7a946bfb38f8b7bfb8704222a1743e6c99e5",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 5.976772785186768,
+      "objective": 5.976772785186768,
+      "valid": 4.663095474243164,
+      "ppl": 105.96358255113411,
+      "seconds": 2.3550250999396667,
+      "tokens_s": 445250.45615304203,
+      "peak_mib": 1009.7109375,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.461341381072998,
+      "objective": 4.461341381072998,
+      "valid": 4.302367210388184,
+      "ppl": 73.87446327509919,
+      "seconds": 4.7530285000102594,
+      "tokens_s": 441224.3688409344,
+      "peak_mib": 1024.96875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, there was a little girl named Tom. She could the little boy in the park and said, \"Let's mommy's moms mom. The little girl was very very happy. She saw a time to play with her mommy"
+  },
+  "best": 256
+}

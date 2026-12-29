@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "swiglu",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 344,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": false,
+    "swiglu": true,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1155728,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f247e532e8630368a51e3e047f4af223863ed6d3a51331a97c36d5b9d82b565a",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.1112799644470215,
+      "objective": 6.1112799644470215,
+      "valid": 4.842629432678223,
+      "ppl": 126.8023319590454,
+      "seconds": 2.223383199889213,
+      "tokens_s": 471612.81062672805,
+      "peak_mib": 1024.11572265625,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.617827892303467,
+      "objective": 4.617827892303467,
+      "valid": 4.473013877868652,
+      "ppl": 87.62040265713689,
+      "seconds": 4.479714699904434,
+      "tokens_s": 468144.0985616201,
+      "peak_mib": 1040.12353515625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I't make her mom, \"I's. He was a big box. They have a little girl named they would be much to know you to play. She saw a time, \"I's"
+  },
+  "best": 256
+}

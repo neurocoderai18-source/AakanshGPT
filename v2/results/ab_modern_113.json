@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "modern",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 416,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151872,
+  "seed": 113,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f448860c67ce0ea9597e9f01c56ddea05bf86df1d09b4cee29c04d90da8b794d",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.061490058898926,
+      "objective": 6.061490058898926,
+      "valid": 4.7404279708862305,
+      "ppl": 114.48318666819351,
+      "seconds": 2.640523499925621,
+      "tokens_s": 397109.1338628634,
+      "peak_mib": 747.818359375,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.495595932006836,
+      "objective": 4.495595932006836,
+      "valid": 4.318002700805664,
+      "ppl": 75.0386039769072,
+      "seconds": 5.313952700002119,
+      "tokens_s": 394650.10668972717,
+      "peak_mib": 763.826171875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's make a little girl. He loved to take her and his room had a time to play with her mom.\nThe little girl was very very happy. She saw a time to play with her mommy"
+  },
+  "best": 256
+}

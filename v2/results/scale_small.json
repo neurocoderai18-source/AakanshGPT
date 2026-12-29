@@ -1,0 +1,99 @@
+{
+  "size": "small",
+  "variant": "classic",
+  "config": {
+    "layers": 5,
+    "width": 256,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 1024,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 5063424,
+  "seed": 42,
+  "steps": 12288,
+  "batch": 8192,
+  "interval": 512,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "2821490646644ef23029e0b752d4f160e6953b3d8ecbbafd70e8bcf977826dbd",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.00038399999999999996,
+      "train": 6.423297882080078,
+      "objective": 6.423297882080078,
+      "valid": 4.764659404754639,
+      "ppl": 117.2911616718602,
+      "seconds": 4.356322800042108,
+      "tokens_s": 240702.08938370328,
+      "peak_mib": 1029.72265625,
+      "micro": 32
+    },
+    {
+      "step": 512,
+      "tokens": 4194304,
+      "lr": 0.000599112852512955,
+      "train": 3.900012731552124,
+      "objective": 3.900012731552124,
+      "valid": 3.3675434589385986,
+      "ppl": 29.00718212882643,
+      "seconds": 17.553319900063798,
+      "tokens_s": 238946.47986132558,
+      "peak_mib": 1045.73046875,
+      "micro": 32
+    },
+    {
+      "step": 640,
+      "tokens": 5242880,
+      "lr": 0.0005982365763816695,
+      "train": 3.3323676586151123,
+      "objective": 3.3323676586151123,
+      "valid": 3.172257900238037,
+      "ppl": 23.861300013353212,
+      "seconds": 22.03960950009059,
+      "tokens_s": 237884.43257029803,
+      "peak_mib": 1045.73046875,
+      "micro": 32
+    },
+    {
+      "step": 1024,
+      "tokens": 8388608,
+      "lr": 0.0005938323655124135,
+      "train": 3.058617353439331,
+      "objective": 3.058617353439331,
+      "valid": 2.8331031799316406,
+      "ppl": 16.99812731303557,
+      "seconds": 35.160548500018194,
+      "tokens_s": 238580.1234015351,
+      "peak_mib": 1045.73046875,
+      "micro": 32
+    },
+    {
+      "step": 1280,
+      "tokens": 10485760,
+      "lr": 0.0005894337968171616,
+      "train": 2.8235106468200684,
+      "objective": 2.8235106468200684,
+      "valid": 2.6926136016845703,
+      "ppl": 14.770229012712166,
+      "seconds": 43.95045310002752,
+      "tokens_s": 238581.38563748813,
+      "peak_mib": 1045.73046875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "1280": "Once upon a time, there was a little girl named Lily. She loved to play outside in the park when she saw a big house. She was playing and wanted to explore. She ran across a big tree and found a big tree in the forest.\n"
+  },
+  "best": 1280
+}

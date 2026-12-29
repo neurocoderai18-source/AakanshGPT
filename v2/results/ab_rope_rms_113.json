@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "rope_rms",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 4,
+    "hidden": 552,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1149304,
+  "seed": 113,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f448860c67ce0ea9597e9f01c56ddea05bf86df1d09b4cee29c04d90da8b794d",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 5.959368705749512,
+      "objective": 5.959368705749512,
+      "valid": 4.6573486328125,
+      "ppl": 105.35637308419867,
+      "seconds": 2.5387991999741644,
+      "tokens_s": 413020.4547136578,
+      "peak_mib": 1052.18310546875,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.450411796569824,
+      "objective": 4.450411796569824,
+      "valid": 4.2962188720703125,
+      "ppl": 73.42165152817392,
+      "seconds": 5.091283899964765,
+      "tokens_s": 411910.245275168,
+      "peak_mib": 1066.69091796875,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I't make her mom, \"I want to take you and them on the big, the day with the little girl. The little girl was very very happy. She saw a time to play with her mommy"
+  },
+  "best": 256
+}
