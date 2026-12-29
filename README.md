@@ -2,22 +2,33 @@
 
 # AakanshGPT
 
-[![CPU tests and offline dashboard](https://github.com/neurocoderai18-source/AakanshGPT/actions/workflows/tests.yml/badge.svg)](https://github.com/neurocoderai18-source/AakanshGPT/actions/workflows/tests.yml) · [Report PDF](v2/docs/report.pdf) · [Markdown study](v2/docs/report.md) · [Reproduction](v2/docs/reproduce.md) · [Trained models](https://github.com/neurocoderai18-source/AakanshGPT/releases/tag/v2.0.0) · [V1 archive](README_V1.md)
+[![CPU tests and dashboard](https://github.com/neurocoderai18-source/AakanshGPT/actions/workflows/tests.yml/badge.svg)](https://github.com/neurocoderai18-source/AakanshGPT/actions/workflows/tests.yml) · [Download V2.1](https://github.com/neurocoderai18-source/AakanshGPT/releases/tag/v2.1.0) · [Report PDF](v2/replication/report.pdf) · [Study](v2/replication/report.md) · [Reproduce](v2/replication/reproduce.md) · [Model card](v2/replication/MODEL_CARD.md)
 
-**What does a modern decoder buy at 12 million parameters?** On one RTX 4050 laptop, Modern cut held-out perplexity by **4.91%** and took **48.3% longer to train**. Classic and Modern started from random weights and processed the same 100,663,296 TinyStories targets in the same order. No pretrained text models or external generation APIs were used.
+Across three matched Base pairs, Modern lowered perplexity in **3 of 3** runs on 1,024 new TinyStories stories. Mean perplexity was **5.309 for Classic** and **5.044 for Modern**. Modern took 1.39× as long to train on this RTX 4050 laptop.
 
-| Measured result | Classic Base | Modern Base |
-|---|---:|---:|
-| Trainable parameters | 12,318,720 | 12,305,280 |
-| Test perplexity | 5.380 | **5.116** |
-| Top-1 next ID | 58.23% | **59.22%** |
-| Bits per UTF-8 byte | 0.6212 | **0.6026** |
-| Training time | **12m 35s** | 18m 40s |
-| Training targets/s | **133,243** | 89,866 |
-| Peak allocation | **1,491 MiB** | 1,896 MiB |
-| FP32 KV at 256 positions, batch 1 | 4.50 MiB | **2.25 MiB** |
+At 251.66 million targets, Classic Large scored **4.389**, Modern Large **4.423** and Modern XL **4.421**. Lower is better. Large uses one matched seed. XL also changes training context and data windows.
 
-On 1,024 reserved stories, Modern reduced loss by 0.05035 nats per ID. The [paired 95% bootstrap interval](v2/results/paired.json) for Modern minus Classic was [−0.05374, −0.04701]. This measures document sampling for **one training seed**. [Raw histories](v2/results) · [Per-story losses](v2/results/document_losses.json) · [Evaluation](v2/metrics.py)
+![Base perplexity and training time by seed](v2/replication/figures/base.png)
+
+Modern minus Classic averaged -0.05118 nats per token at Base. The 95% paired t interval across seeds was [-0.05981, -0.04255]. Three seeds give limited evidence about future runs. [Paired results](v2/replication/results/comparison.json) · [Protocol](v2/replication/protocol.md)
+
+## Final checkpoints on the confirmation set
+
+| Model | Parameters | Context | Training targets | PPL | Top-1 |
+|---|---:|---:|---:|---:|---:|
+| base_classic_42 | 12,318,720 | 256 | 100,663,296 | 5.3095 | 58.64% |
+| base_modern_42 | 12,305,280 | 256 | 100,663,296 | 5.0556 | 59.51% |
+| base_classic_71 | 12,318,720 | 256 | 100,663,296 | 5.3066 | 58.65% |
+| base_modern_71 | 12,305,280 | 256 | 100,663,296 | 5.0510 | 59.57% |
+| base_classic_113 | 12,318,720 | 256 | 100,663,296 | 5.3117 | 58.62% |
+| base_modern_113 | 12,305,280 | 256 | 100,663,296 | 5.0265 | 59.56% |
+| large_classic | 30,600,704 | 256 | 251,658,240 | 4.3888 | 62.23% |
+| large_modern | 30,639,616 | 256 | 251,658,240 | 4.4228 | 62.30% |
+| xl | 50,481,216 | 512 | 251,658,240 | 4.4206 | 62.83% |
+
+XL continued from step 256 to 30,720. The [full scores](v2/replication/results/scores.json) include both the last step and lowest development loss checkpoint on both test sets. The [training ledger](v2/replication/results/ledger.json) counts 903,872,512 additional targets and 1,474,297,856 cumulative V2 targets across 50 fits.
+
+![Large and XL development curves](v2/replication/figures/curves.png)
 
 ## Explore the lab
 
@@ -32,100 +43,21 @@ python -m pip install streamlit plotly pandas
 python -m streamlit run lab_v2.py --server.port 8502
 ```
 
-To enable live side-by-side generation, stop the saved lab first or use another terminal with the same environment. The CLI download includes [Classic](https://github.com/neurocoderai18-source/AakanshGPT/releases/download/v2.0.0/base_classic.pt), [Modern](https://github.com/neurocoderai18-source/AakanshGPT/releases/download/v2.0.0/base_modern.pt), [BPE](https://github.com/neurocoderai18-source/AakanshGPT/releases/download/v2.0.0/bpe.json), [config](v2/config.json), [model cards](v2/MODEL_CARD.md) and [checksums](v2/SHA256SUMS).
+## Generate with XL
 
-```powershell
+From this checkout with GitHub CLI, download only XL and run the checksum-verified CPU demo.
+
+~~~powershell
 python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
-python -m pip install -r requirements.txt
-gh release download v2.0.0 --dir checkpoints/release-v2
-python -m v2.verify --install checkpoints/release-v2
-python -m pytest -q
-python -m v2.check_lab
-python -m streamlit run lab_v2.py --server.port 8502
-```
+gh release download v2.1.0 --pattern xl.pt --dir checkpoints/demo21
+python -m v2.replication.release checkpoints/demo21 --model xl --prompt "Once upon a time"
+~~~
 
-Start the [local API](http://127.0.0.1:8002/docs) separately with `python -m uvicorn v2.api:app --host 127.0.0.1 --port 8002`. The V1 app and API remain available through `app.py` and `api.main:app`.
+[All model configurations](v2/replication/config.json) · [Verification and training](v2/replication/reproduce.md) · [Checksums](v2/replication/SHA256SUMS) · [XL outputs](v2/replication/results/samples_xl.json)
 
-## Two architectures, one data order
+## Earlier studies
 
-![Classic decoder diagram](v2/figures/classic.png)
-![Modern decoder diagram](v2/figures/modern.png)
-
-Both are six-block pre-normalized decoders with width 384, six query heads and tied weights. Modern drops projection biases, rotates queries and keys, uses RMSNorm and a gated SiLU branch, and stores three KV heads. Hidden width compensates for parameter changes. [Source](v2/model.py) · [Derivations and parameter counts](v2/docs/report.md) · [Geometry grid](v2/results/probe.json)
-
-![Matched training curves](v2/figures/learning.png)
-
-## Scaling and ablations
-
-| Classic model | Parameters | Dev nats at 10,485,760 targets |
-|---|---:|---:|
-| Nano | 1,152,128 | 3.155 |
-| Small | 5,063,424 | 2.693 |
-| Base | 12,318,720 | 2.485 |
-| Large | 30,600,704 | 2.387 |
-
-![Parameter efficiency](v2/figures/parameters.png)
-
-The separate [long Large run](v2/results/long_large.json) completed 251,658,240 targets and scored 4.458 selected-checkpoint PPL. [Modern XL](v2/results/xl.json) trained 50,481,216 parameters for 2,097,152 targets and scored 29.696. XL is a feasibility trial with an unfinished longer schedule. Its unequal budget precludes a size ranking. [All scaling milestones](v2/results/scaling.json)
-
-![Classic Large learning history](v2/figures/large.png)
-
-![Ablation effects](v2/figures/ablation.png)
-
-Eight [Nano variants](v2/results/ablation.json) ran for 2.10M targets each at three seeds. RoPE alone lowered paired development loss by 0.155 nats on average. RMSNorm and SwiGLU alone raised it. At fixed feedforward width, GQA changed loss by −0.0007 ± 0.0137 nats with different signs across seeds. The error bars are sample SD across seeds. Short horizons and feedforward width compensation limit causal conclusions.
-
-## Inference and storage
-
-| Classic Base at 256 IDs | Full | Masked dynamic | Mask-free dynamic | Static |
-|---|---:|---:|---:|---:|
-| Batch 1, targets/s | 296 | 214 | 266 | 259 |
-| Batch 4, targets/s | 850 | 899 | 1,129 | 1,075 |
-
-![Cache relative throughput](v2/figures/cache.png)
-
-The [old benchmark replay](v2/results/replay.json) again found slower cached generation. Eight Classic decode steps built 48 redundant triangular masks in the legacy control. Removing them helped but recomputation still won at batch one. Batch four changed the outcome. These are fixed-continuation CUDA measurements with five trials per setting. In a separate [CUDA Graph diagnostic](v2/results/launch.json), replay changed the ordering at batch one. At 256 IDs the dynamic Classic path reached 1,529 forced targets/s versus 666 for full replay. Both exclude capture time and interactive sampling.
-
-[Raw trials](v2/results/cache.json) · [Dispatch counts](v2/results/profile.json) · [Benchmark methods](v2/docs/benchmarks.md)
-
-- Group INT4 reduced the Modern file size by 7.07×. Restoring to FP32 raised PPL to 5.233. [Compression results](v2/results/compression.json) measure storage and runtime separately.
-- [Distillation](v2/results/paired.json) cost 2.41× the hard-label training time and gave an inconclusive paired difference. The teacher was the trained Modern Base.
-- The [1,024-position probe](v2/results/long_context.json) scored 25% on four-way zero-shot recall. Input support alone cannot establish reasoning.
-
-## First fixed prompt
-
-The shared prompt was **Once upon a time**. These are literal beginnings of the first logged continuations. No example was selected for quality.
-
-**Classic** · “there was a girl named Anna.”
-
-**Modern** · “there was a little girl called Jane.”
-
-[All Classic outputs](v2/results/samples_base_classic.json) · [All Modern outputs](v2/results/samples_base_modern.json) · [Prompt suite](v2/prompts.json) · [Overlap scan](v2/results/overlap.json)
-
-## V1 and V2
-
-| Study | Training runs | Processed targets | Evaluation |
-|---|---:|---:|---|
-| [V1](https://github.com/neurocoderai18-source/AakanshGPT/releases/tag/v1.0.0) | 29 | 218,046,464 | 131,072 packed targets, Base PPL 5.776 |
-| V2 | 45 | 570,425,344 | 244,477 document content targets, Classic 5.380 and Modern 5.116 |
-
-The [V1 audit](v2/results/audit.json) preserved the original results. Rescoring V1 Base on the new documents gave [5.365](v2/results/bridge.json). Use that figure when comparing the same targets. Repeated designs count toward compute, not independent evidence.
-
-## Reproduce the research
-
-Follow the [full instructions](v2/docs/reproduce.md) in a new training checkout. Use CUDA PyTorch instead of the CPU wheel above. The V1 release is needed only for the historical bridge and profiling. The primary protocol and [exploratory controls](v2/docs/extensions.md) are recorded separately.
-
-```powershell
-gh release download v1.0.0 --pattern base.best.pt --dir checkpoints
-python prepare.py
-python -m v2.corpus
-python -m v2.probe --native
-python -m v2.probe
-python -u -m v2.train pilot principal ablation scale student context flagship extend-large controls
-python -u -m v2.study
-python -m v2.figures
-```
-
-[Protocol](v2/docs/protocol.md) · [Corpus digests](v2/results/corpus.json) · [Full run ledger](v2/results/totals.json) · [Training implementation](v2/train.py) · [Figures](v2/figures)
+[V2.0](README_V2.md) covers the original Base pair, scaling, ablations, inference, compression and distillation. Its [API and live generation instructions](v2/docs/reproduce.md) use the original seed 42 weights. [V1](README_V1.md) preserves the first experiments.
 
 ## Limitations and authorship
 

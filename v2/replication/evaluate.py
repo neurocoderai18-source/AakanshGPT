@@ -1,5 +1,6 @@
 """Score both endpoints and prepare fixed-budget inference weights after all fits."""
 
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -86,7 +87,7 @@ def compare(parts):
     }
 
 
-def evaluate():
+def evaluate(rerun=False):
     torch.set_num_threads(3)
     logs = validate()
     for log in logs.values():
@@ -126,7 +127,7 @@ def evaluate():
                         model, docs, count, context=256 if key == "xl_256" else None
                     )
                 print(key, endpoint, row["confirmation"]["ppl"], flush=True)
-            if endpoint == "selected" and name in HISTORICAL:
+            if not rerun and endpoint == "selected" and name in HISTORICAL:
                 ref = read("quality", OLD)[HISTORICAL[name]]
                 if abs(scores[name][endpoint]["final"]["loss"] - ref["loss"]) > 1e-4:
                     raise ValueError(f"V2.0 score drift for {name}")
@@ -158,4 +159,10 @@ def evaluate():
 
 
 if __name__ == "__main__":
-    evaluate()
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--rerun",
+        action="store_true",
+        help="Allow independent retraining to differ from archived losses",
+    )
+    evaluate(parser.parse_args().rerun)

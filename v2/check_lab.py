@@ -19,6 +19,14 @@ def exercise():
         app.sidebar.radio[0].set_value(label).run()
         check()
         assert app.title[0].value == ("AakanshGPT Lab" if i == 1 else label[2:].strip())
+        if i == 1:
+            assert len(app.metric) == 4
+            app.radio[0].set_value("final")
+            app.radio[1].set_value("selected")
+            app.selectbox[0].set_value("base_classic_71")
+            app.slider[0].set_value(2).run()
+            check()
+            assert len(app.dataframe) == 2
         if i == 2:
             if app.toggle[0].value:
                 app.slider[3].set_value(8)

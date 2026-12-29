@@ -165,7 +165,7 @@ def selected():
 
 
 with st.sidebar:
-    label("AAKANSHGPT   /   V2")
+    label("AAKANSHGPT   /   V2.1")
     st.subheader("Research lab")
     page = st.radio(
         "Study",
@@ -184,33 +184,131 @@ quality = read("quality")
 paired = read("paired")
 delta = paired["modern_minus_classic"]
 if i == 1:
-    st.write(
-        "Two decoders, one sequence of training windows. Compare the held-out predictions, training cost and time to generate each token."
+    from v2.replication.analysis import (
+        LARGE,
+        NAMES as MODELS,
+        PAIRS,
+        SEEDS,
+        history,
+        read as record,
     )
+
+    st.write(
+        "Compare three pairs of Base models and follow the 251.66 million target runs on one RTX 4050 laptop."
+    )
+    left, right = st.columns(2)
+    split = left.radio(
+        "Story set",
+        ["confirmation", "final"],
+        horizontal=True,
+        format_func={"confirmation": "New confirmation", "final": "Original V2"}.get,
+    )
+    endpoint = right.radio(
+        "Checkpoint",
+        ["terminal", "selected"],
+        horizontal=True,
+        format_func={
+            "terminal": "Final step",
+            "selected": "Lowest development loss",
+        }.get,
+    )
+    effects = record("comparison")[endpoint][split]
+    stats = effects["base"]
+    values = {k: v[endpoint][split] for k, v in record("scores").items()}
+    ledger = record("ledger")["rows"]
     metrics(
         [
-            ("Targets per Base", f"{runs[PAIR[0]]['tokens'] / 1e6:.2f} M"),
-            ("Classic perplexity", f"{quality[PAIR[0]]['ppl']:.3f}"),
-            ("Modern perplexity", f"{quality[PAIR[1]]['ppl']:.3f}"),
-            ("Test stories", f"{delta['documents']:,}"),
+            ("Classic Base · mean PPL", f"{effects['classic']['ppl']['mean']:.3f}"),
+            ("Modern Base · mean PPL", f"{effects['modern']['ppl']['mean']:.3f}"),
+            ("Modern Large · PPL", f"{values['large_modern']['ppl']:.3f}"),
+            ("Modern XL · PPL", f"{values['xl']['ppl']:.3f}"),
         ]
     )
-    a, b = st.columns([1.7, 1])
-    with a:
-        curve()
-    with b:
-        st.subheader("Paired evidence")
-        lo, hi = delta["ci95"]
+    st.caption(
+        "Lower perplexity is better. Each set contains 1,024 stories. The primary comparison uses the final step on the new stories."
+    )
+    base, scaling, prompts = st.tabs(
+        ["Base by seed", "Large and XL", "Generated stories"]
+    )
+    with base:
+        f = go.Figure()
+        for j, family in enumerate(NAMES):
+            f.add_scatter(
+                x=list(map(str, SEEDS)),
+                y=[values[p[j]]["ppl"] for p in PAIRS],
+                mode="markers",
+                marker_size=15,
+                name=family,
+            )
+        f.update_xaxes(type="category")
+        plot(
+            f,
+            "Held-out perplexity after 100.66M training targets per run",
+            "Training seed",
+            "Perplexity",
+        )
+        lo, hi = stats["t95"]
         st.write(
-            f"Modern minus Classic was {delta['loss_delta']:+.4f} nats per token. The 95% document bootstrap interval was [{lo:+.4f}, {hi:+.4f}]."
+            f"Modern minus Classic averaged {stats['mean']:+.5f} nats per token. The 95% t interval across three seed pairs is [{lo:+.5f}, {hi:+.5f}]. Three pairs provide limited evidence about future seeds."
+        )
+        table(
+            [
+                {
+                    "Seed": seed,
+                    "Classic PPL": values[a]["ppl"],
+                    "Modern PPL": values[b]["ppl"],
+                    "Loss change": d,
+                    "Classic min": ledger[a]["seconds"] / 60,
+                    "Modern min": ledger[b]["seconds"] / 60,
+                }
+                for seed, (a, b), d in zip(SEEDS, PAIRS, stats["values"])
+            ]
+        )
+    with scaling:
+        f = go.Figure()
+        for k in [*LARGE, "xl"]:
+            rows = history(k)["history"]
+            f.add_scatter(
+                x=[r["tokens"] / 1e6 for r in rows],
+                y=[r["valid"] for r in rows],
+                name=k.replace("_", " ").title() if k != "xl" else "XL",
+                mode="lines",
+            )
+        plot(
+            f,
+            "Development loss across the full schedule",
+            "Millions of targets",
+            "Nats per token",
+        )
+        table(
+            [
+                {
+                    "Model": k,
+                    "PPL": values[k]["ppl"],
+                    "Top 1 %": 100 * values[k]["top1"],
+                    "Bits per byte": values[k]["bpb"],
+                    "Step": ledger[k.removesuffix("_256")][
+                        "step" if endpoint == "terminal" else "selected_step"
+                    ],
+                }
+                for k in [*LARGE, "xl", "xl_256"]
+            ]
         )
         st.caption(
-            "One training seed per Base model. The interval describes story sampling."
+            "Large shares a training order across both architectures. XL trains at context 512. The xl_256 row rescores the same XL weights with shorter chunks. Each Large and XL run uses seed 42."
         )
-        label("SAVED MODERN OUTPUT   /   PROMPT 01")
-        s = read("samples_base_modern")[0]
-        st.write(s["prompt"] + s["text"])
-    summary(PAIR)
+    with prompts:
+        choice = st.selectbox("Final-step model", MODELS, index=len(MODELS) - 1)
+        outputs = record("samples_" + choice)
+        j = st.slider("Prompt", 1, len(outputs), 1)
+        st.caption(
+            "Fixed samples from the released weights with a maximum of 64 generated tokens."
+        )
+        st.write(outputs[j - 1]["prompt"])
+        st.text(outputs[j - 1]["text"])
+    st.caption(
+        "Sections 02–16 retain the V2.0 studies, including the original seed 42 pair and early XL trial."
+    )
 elif i == 2:
     available = find_spec("torch") is not None and all(
         Path(f"checkpoints/v2/{n}.pt").exists() for n in PAIR
@@ -430,7 +528,8 @@ elif i == 10:
     st.caption(
         "Compute is estimated as six times parameters times targets. Models can have different kernel costs."
     )
-    st.subheader("Longer Classic Large schedule")
+    st.subheader("V2.0 Classic Large and XL pilot")
+    st.info("See Research overview for the full Modern Large and XL schedules.")
     st.caption(
         "A separate cosine horizon. Compare the training and validation histories within this run."
     )
@@ -578,6 +677,9 @@ elif i == 15:
         "Lengths are whitespace words. Exact substring uses raw case-sensitive text. The prompt suite is small and cannot rule out memorisation."
     )
 else:
+    st.caption(
+        "Original V2.0 findings. The research overview adds two Base seeds and the full Large and XL results."
+    )
     st.markdown(Path("v2/docs/findings.md").read_text(encoding="utf8"))
     table(
         [
