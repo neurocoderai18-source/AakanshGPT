@@ -1,0 +1,54 @@
+{
+  "prefix_sha256": "fb1a135bf33ed5e2641aa7581316f81aa8393015316cbd9c805646ea2260eb62",
+  "seed": 2026,
+  "source": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStories-train.txt",
+  "merges": 3839,
+  "train": {
+    "docs": 98996,
+    "sha256": "6a3e21bbff6998a23940fa2cc616bb0b9eddd45061e564cb177120220af7fa9c",
+    "positions": 22305244,
+    "types": 3896
+  },
+  "valid": {
+    "docs": 5499,
+    "sha256": "6eccf11a123c8fe036a67622cd44057b704f83ec4b3f70b66fd5c13b802cab5b",
+    "positions": 1230038,
+    "types": 3709,
+    "repeated_windows": 0
+  },
+  "test": {
+    "docs": 5499,
+    "sha256": "ea48bfacdfc62ad6292e10ef24d87cbf1175fdaa37e8ba8f1cef09a7d4864763",
+    "positions": 1243483,
+    "types": 3716,
+    "repeated_windows": 0
+  },
+  "valid_screen": {
+    "near_reference": 0
+  },
+  "test_screen": {
+    "near_reference": 0
+  },
+  "fresh_screen": {
+    "exact": 17,
+    "near_reference": 0
+  },
+  "dev": {
+    "docs": 512,
+    "positions": 115678,
+    "sha256": "023816465befda30cc88bcb1bd1aed9275f83a43bf2cc7be6a78b0938058b5f2",
+    "utf8": 454508
+  },
+  "legacy_screened": {
+    "docs": 512,
+    "positions": 112674,
+    "sha256": "b1062052b461d98e657940441967ef2a3f81e5d9611ed4c0528f60c6c1fea952",
+    "utf8": 443464
+  },
+  "final": {
+    "docs": 1024,
+    "positions": 245501,
+    "sha256": "90aa034c5a0fe3fe9e4711339c4b3d0a10261aef7a6ddcba215be3922ab91d50",
+    "utf8": 955365
+  }
+}
