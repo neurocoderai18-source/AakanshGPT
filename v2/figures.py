@@ -646,6 +646,76 @@ def measured():
     )
     save("overlap")
 
+    long = read("long_large")
+    ax = plate(
+        "Classic Large   /   longer training",
+        "Separate 30,720-step schedule. Interval training means and fixed packed development losses.",
+    )
+    for key, label in [("train", "Training"), ("valid", "Development")]:
+        ax.plot(
+            [r["tokens"] / 1e6 for r in long["history"]],
+            [r[key] for r in long["history"]],
+            label=label,
+            lw=2.5,
+        )
+    best = next(r for r in long["history"] if r["step"] == long["best"])
+    ax.scatter(
+        [best["tokens"] / 1e6],
+        [best["valid"]],
+        s=72,
+        color=TEAL,
+        zorder=4,
+        label="Selected checkpoint",
+    )
+    ax.set(xlabel="Millions of training targets", ylabel="Cross-entropy (nats / ID)")
+    ax.legend()
+    save("large")
+    rows = read("launch")
+    axes = plate(
+        "What changes under CUDA Graph replay?",
+        "One sequence, 16 forced inputs. Median of ten traces. Capture time and prefill are excluded.",
+        2,
+    )
+    for i, (ax, n) in enumerate(zip(axes, PAIR)):
+        data = [r for r in rows if r["model"] == n]
+        x = np.arange(len(data))
+        for j, (key, label) in enumerate(
+            [("eager_tps", "Eager"), ("graph_tps", "Graph replay")]
+        ):
+            ax.bar(
+                x + (j - 0.5) * 0.37, [r[key] for r in data], width=0.36, label=label
+            )
+        ax.set_xticks(
+            x, [str(r["length"]) + "\\n" + r["mode"].title() for r in data], fontsize=9
+        )
+        ax.set(
+            xlabel=n[5:].title() + "   /   terminal prefix (IDs)",
+            ylabel="Forced targets / s",
+        )
+        ax.set_ylim(0, ax.get_ylim()[1] * 1.25)
+        ax.legend(ncols=2, fontsize=9, loc="upper left")
+    save("launch")
+    data = read("domain")["models"]
+    ax = plate(
+        "Transfer from stories to drama",
+        "Matched 10.49M-target runs. Same story tokenizer in both domains. Lower is better.",
+    )
+    x = np.arange(5)
+    for i, (key, name) in enumerate(
+        [("stories", "TinyStories"), ("drama", "Tiny Shakespeare")]
+    ):
+        ax.bar(
+            x + (i - 0.5) * 0.37,
+            [r[key]["bpb"] for r in list(data.values())[:5]],
+            width=0.36,
+            label=name,
+        )
+    ax.set_xticks(x, ["Nano", "Small", "Classic Base", "Modern Base", "Large"])
+    ax.set_ylabel("Bits per UTF-8 byte")
+    ax.legend(ncols=2)
+    ax.set_ylim(0, ax.get_ylim()[1] * 1.2)
+    save("domain")
+
 
 if __name__ == "__main__":
     diagram()

@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "modern",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 416,
+    "context": 512,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151872,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "1424a4841f264b8987c44779d6f1810a3c1bd5bd08e8914d9b989321664a2707",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.025818347930908,
+      "objective": 6.025818347930908,
+      "valid": 4.688220500946045,
+      "ppl": 108.65964792290148,
+      "seconds": 2.5920803998596966,
+      "tokens_s": 404530.661956611,
+      "peak_mib": 761.02783203125,
+      "micro": 16
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.478856563568115,
+      "objective": 4.478856563568115,
+      "valid": 4.333239555358887,
+      "ppl": 76.19071122736726,
+      "seconds": 5.190333700040355,
+      "tokens_s": 404049.5507993435,
+      "peak_mib": 779.03564453125,
+      "micro": 16
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I't make a little girl named Lily."
+  },
+  "best": 256
+}

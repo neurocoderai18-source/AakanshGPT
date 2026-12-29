@@ -2247,6 +2247,568 @@
       "longest_at_least_3": 0
     }
   ],
+  "long_large": [
+    {
+      "index": 0,
+      "category": "story",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 50,
+      "matched8": 11,
+      "max_trigram_jaccard": 0.07792207792207792,
+      "longest_at_least_3": 9
+    },
+    {
+      "index": 1,
+      "category": "story",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 47,
+      "matched8": 10,
+      "max_trigram_jaccard": 0.11607142857142858,
+      "longest_at_least_3": 10
+    },
+    {
+      "index": 2,
+      "category": "story",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 42,
+      "matched8": 18,
+      "max_trigram_jaccard": 0.13986013986013987,
+      "longest_at_least_3": 21
+    },
+    {
+      "index": 3,
+      "category": "story",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 19,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.0390625,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 4,
+      "category": "story",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 50,
+      "matched8": 6,
+      "max_trigram_jaccard": 0.05921052631578947,
+      "longest_at_least_3": 9
+    },
+    {
+      "index": 5,
+      "category": "story",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 49,
+      "matched8": 2,
+      "max_trigram_jaccard": 0.04918032786885246,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 6,
+      "category": "story",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 42,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.03664921465968586,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 7,
+      "category": "story",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 43,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.03125,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 8,
+      "category": "character",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 42,
+      "matched8": 5,
+      "max_trigram_jaccard": 0.053763440860215055,
+      "longest_at_least_3": 11
+    },
+    {
+      "index": 9,
+      "category": "character",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 44,
+      "matched8": 8,
+      "max_trigram_jaccard": 0.05185185185185185,
+      "longest_at_least_3": 11
+    },
+    {
+      "index": 10,
+      "category": "character",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 45,
+      "matched8": 3,
+      "max_trigram_jaccard": 0.051470588235294115,
+      "longest_at_least_3": 9
+    },
+    {
+      "index": 11,
+      "category": "character",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 40,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.03546099290780142,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 12,
+      "category": "character",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 28,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.05172413793103448,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 13,
+      "category": "character",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 23,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.046153846153846156,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 14,
+      "category": "character",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 33,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.029585798816568046,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 15,
+      "category": "character",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 49,
+      "matched8": 14,
+      "max_trigram_jaccard": 0.060240963855421686,
+      "longest_at_least_3": 13
+    },
+    {
+      "index": 16,
+      "category": "dialogue",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 37,
+      "matched8": 18,
+      "max_trigram_jaccard": 0.0703125,
+      "longest_at_least_3": 12
+    },
+    {
+      "index": 17,
+      "category": "dialogue",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 45,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.02857142857142857,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 18,
+      "category": "dialogue",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 40,
+      "matched8": 2,
+      "max_trigram_jaccard": 0.045454545454545456,
+      "longest_at_least_3": 9
+    },
+    {
+      "index": 19,
+      "category": "dialogue",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 39,
+      "matched8": 1,
+      "max_trigram_jaccard": 0.03571428571428571,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 20,
+      "category": "dialogue",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 44,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.022988505747126436,
+      "longest_at_least_3": 6
+    },
+    {
+      "index": 21,
+      "category": "dialogue",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 32,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.029069767441860465,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 22,
+      "category": "dialogue",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 37,
+      "matched8": 1,
+      "max_trigram_jaccard": 0.022222222222222223,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 23,
+      "category": "dialogue",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 35,
+      "matched8": 4,
+      "max_trigram_jaccard": 0.03389830508474576,
+      "longest_at_least_3": 10
+    },
+    {
+      "index": 24,
+      "category": "narrative",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 41,
+      "matched8": 8,
+      "max_trigram_jaccard": 0.042105263157894736,
+      "longest_at_least_3": 10
+    },
+    {
+      "index": 25,
+      "category": "narrative",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 44,
+      "matched8": 5,
+      "max_trigram_jaccard": 0.058823529411764705,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 26,
+      "category": "narrative",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 43,
+      "matched8": 7,
+      "max_trigram_jaccard": 0.03968253968253968,
+      "longest_at_least_3": 10
+    },
+    {
+      "index": 27,
+      "category": "narrative",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 49,
+      "matched8": 6,
+      "max_trigram_jaccard": 0.06338028169014084,
+      "longest_at_least_3": 9
+    },
+    {
+      "index": 28,
+      "category": "narrative",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 46,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.029940119760479042,
+      "longest_at_least_3": 6
+    },
+    {
+      "index": 29,
+      "category": "narrative",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 31,
+      "matched8": 11,
+      "max_trigram_jaccard": 0.06976744186046512,
+      "longest_at_least_3": 11
+    },
+    {
+      "index": 30,
+      "category": "narrative",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 47,
+      "matched8": 1,
+      "max_trigram_jaccard": 0.05185185185185185,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 31,
+      "category": "narrative",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 47,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.03932584269662921,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 32,
+      "category": "unusual",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 39,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.038461538461538464,
+      "longest_at_least_3": 6
+    },
+    {
+      "index": 33,
+      "category": "unusual",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 45,
+      "matched8": 1,
+      "max_trigram_jaccard": 0.044444444444444446,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 34,
+      "category": "unusual",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 22,
+      "matched8": 4,
+      "max_trigram_jaccard": 0.08653846153846154,
+      "longest_at_least_3": 11
+    },
+    {
+      "index": 35,
+      "category": "unusual",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 33,
+      "matched8": 7,
+      "max_trigram_jaccard": 0.04,
+      "longest_at_least_3": 10
+    },
+    {
+      "index": 36,
+      "category": "unusual",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 41,
+      "matched8": 7,
+      "max_trigram_jaccard": 0.05699481865284974,
+      "longest_at_least_3": 13
+    },
+    {
+      "index": 37,
+      "category": "unusual",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 47,
+      "matched8": 12,
+      "max_trigram_jaccard": 0.1111111111111111,
+      "longest_at_least_3": 12
+    },
+    {
+      "index": 38,
+      "category": "unusual",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 28,
+      "matched8": 4,
+      "max_trigram_jaccard": 0.07096774193548387,
+      "longest_at_least_3": 10
+    },
+    {
+      "index": 39,
+      "category": "unusual",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 48,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.04032258064516129,
+      "longest_at_least_3": 6
+    },
+    {
+      "index": 40,
+      "category": "pattern",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 45,
+      "matched8": 9,
+      "max_trigram_jaccard": 0.06578947368421052,
+      "longest_at_least_3": 11
+    },
+    {
+      "index": 41,
+      "category": "pattern",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 40,
+      "matched8": 1,
+      "max_trigram_jaccard": 0.03821656050955414,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 42,
+      "category": "pattern",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 44,
+      "matched8": 8,
+      "max_trigram_jaccard": 0.046632124352331605,
+      "longest_at_least_3": 9
+    },
+    {
+      "index": 43,
+      "category": "pattern",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 23,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.034013605442176874,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 44,
+      "category": "pattern",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 45,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.029411764705882353,
+      "longest_at_least_3": 6
+    },
+    {
+      "index": 45,
+      "category": "pattern",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 50,
+      "matched8": 2,
+      "max_trigram_jaccard": 0.055900621118012424,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 46,
+      "category": "pattern",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 44,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.028409090909090908,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 47,
+      "category": "pattern",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 34,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.04201680672268908,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 48,
+      "category": "outside",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 36,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.022222222222222223,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 49,
+      "category": "outside",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 47,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.04375,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 50,
+      "category": "outside",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 0,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.02,
+      "longest_at_least_3": 4
+    },
+    {
+      "index": 51,
+      "category": "outside",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 49,
+      "matched8": 4,
+      "max_trigram_jaccard": 0.06626506024096386,
+      "longest_at_least_3": 10
+    },
+    {
+      "index": 52,
+      "category": "outside",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 41,
+      "matched8": 2,
+      "max_trigram_jaccard": 0.0425531914893617,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 53,
+      "category": "outside",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 40,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.029239766081871343,
+      "longest_at_least_3": 7
+    },
+    {
+      "index": 54,
+      "category": "outside",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 43,
+      "matched8": 1,
+      "max_trigram_jaccard": 0.06,
+      "longest_at_least_3": 8
+    },
+    {
+      "index": 55,
+      "category": "outside",
+      "substring": false,
+      "prompt_plus_completion": false,
+      "unique8": 44,
+      "matched8": 0,
+      "max_trigram_jaccard": 0.03684210526315789,
+      "longest_at_least_3": 7
+    }
+  ],
   "xl": [
     {
       "index": 0,

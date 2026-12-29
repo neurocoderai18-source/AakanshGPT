@@ -85,7 +85,7 @@ python -m pytest -q
 
 Training and device profiling were measured on CUDA with BF16 support. Full study includes a CUDA Graph diagnostic. If your backend cannot capture the trace, run the other modules individually as listed in [study.py](../study.py) and record the limitation. Avoid other heavy GPU jobs during timings. Drama evaluation uses the original verified Tiny Shakespeare file from prepare.py. The overall tests include released evidence checks, so run on the original checkout first. A new machine can produce different training curves and speed ratios.
 
-The original order of work was the [primary protocol](protocol.md), followed by the [extensions](extensions.md). The combined command reproduces the final design. The conditioned secondary questions were not part of the primary test. Random floating-point order, thermal state and backend versions can affect measured outcomes. Figures are regenerated from actual JSON. Narrative text describes the released snapshot only.
+The original order of work was the [primary protocol](protocol.md), followed by the [extensions](extensions.md). The combined command reproduces the final design. The conditioned secondary questions were not part of the primary test. Random floating-point order, thermal state and backend versions can affect measured outcomes. Figures are regenerated from actual JSON. Narrative text describes the released snapshot only. Run `python -m v2.report` on the untouched release results to rebuild that snapshot in Markdown and PDF. It includes fixed interpretations and checks for the original run count.
 
 ## Interrupted jobs and longer schedules
 

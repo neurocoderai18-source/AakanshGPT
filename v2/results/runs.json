@@ -16,7 +16,7 @@
     "test_ppl": 5.379987579252692,
     "file_bytes": 49301977,
     "approx_flops": 7440257746206720,
-    "generation_tps": 270.89890225756943
+    "generation_tps": 289.1911888369674
   },
   "base_modern": {
     "step": 12288,
@@ -35,7 +35,7 @@
     "test_ppl": 5.115812797126388,
     "file_bytes": 49236321,
     "approx_flops": 7432140258017280,
-    "generation_tps": 133.05285715436213
+    "generation_tps": 150.95159847492533
   },
   "scale_nano": {
     "step": 1280,
@@ -91,6 +91,24 @@
     "file_bytes": 122442231,
     "approx_flops": 1925229827850240
   },
+  "long_large": {
+    "step": 30720,
+    "tokens": 251658240,
+    "lr": 6.0000000000000015e-05,
+    "train": 1.3629299402236938,
+    "objective": 1.3629299402236938,
+    "valid": 1.562558889389038,
+    "ppl": 4.771014135802472,
+    "seconds": 4336.591581399785,
+    "tokens_s": 58031.34449630799,
+    "peak_mib": 2386.67529296875,
+    "micro": 32,
+    "params": 30600704,
+    "selected_step": 30208,
+    "test_ppl": 4.458082203126779,
+    "file_bytes": 122442113,
+    "approx_flops": 46205515868405760
+  },
   "xl": {
     "step": 256,
     "tokens": 2097152,
@@ -126,7 +144,7 @@
     "test_ppl": 29.61243141875172,
     "file_bytes": 20272017,
     "approx_flops": 159281546526720,
-    "generation_tps": 290.12518086710367
+    "generation_tps": 345.05222367170717
   },
   "kd": {
     "step": 640,
@@ -145,7 +163,115 @@
     "test_ppl": 29.541804580716367,
     "file_bytes": 20271813,
     "approx_flops": 159281546526720,
-    "generation_tps": 303.87027295379517
+    "generation_tps": 271.81580189009674
+  },
+  "fixed_ctx_128": {
+    "step": 256,
+    "tokens": 2097152,
+    "lr": 6.0000000000000015e-05,
+    "train": 4.455812931060791,
+    "objective": 4.455812931060791,
+    "valid": 4.281299591064453,
+    "ppl": 72.33438406886037,
+    "seconds": 5.160900800023228,
+    "tokens_s": 406353.8675245533,
+    "peak_mib": 763.8642578125,
+    "micro": 64,
+    "params": 1151872,
+    "selected_step": 256,
+    "test_ppl": 72.175675131126,
+    "file_bytes": 4615811,
+    "approx_flops": 14493904011264
+  },
+  "fixed_ctx_512": {
+    "step": 256,
+    "tokens": 2097152,
+    "lr": 6.0000000000000015e-05,
+    "train": 4.478856563568115,
+    "objective": 4.478856563568115,
+    "valid": 4.333239555358887,
+    "ppl": 76.19071122736726,
+    "seconds": 5.190333700040355,
+    "tokens_s": 404049.5507993435,
+    "peak_mib": 779.03564453125,
+    "micro": 16,
+    "params": 1151872,
+    "selected_step": 256,
+    "test_ppl": 75.9062604152325,
+    "file_bytes": 4615811,
+    "approx_flops": 14493904011264
+  },
+  "fixed_ctx_1024": {
+    "step": 256,
+    "tokens": 2097152,
+    "lr": 6.0000000000000015e-05,
+    "train": 4.48783016204834,
+    "objective": 4.48783016204834,
+    "valid": 4.338998317718506,
+    "ppl": 76.6307412253593,
+    "seconds": 5.5229962999001145,
+    "tokens_s": 379712.7294903181,
+    "peak_mib": 765.92578125,
+    "micro": 8,
+    "params": 1151872,
+    "selected_step": 256,
+    "test_ppl": 76.92529216043323,
+    "file_bytes": 4615837,
+    "approx_flops": 14493904011264
+  },
+  "fixed_gqa_42": {
+    "step": 256,
+    "tokens": 2097152,
+    "lr": 6.0000000000000015e-05,
+    "train": 4.56624698638916,
+    "objective": 4.56624698638916,
+    "valid": 4.443258285522461,
+    "ppl": 85.05161313148201,
+    "seconds": 4.08503820002079,
+    "tokens_s": 513373.9018620014,
+    "peak_mib": 722.4716796875,
+    "micro": 32,
+    "params": 1102592,
+    "selected_step": 256,
+    "test_ppl": 85.00811307749115,
+    "file_bytes": 4424977,
+    "approx_flops": 13873818107904
+  },
+  "fixed_gqa_71": {
+    "step": 256,
+    "tokens": 2097152,
+    "lr": 6.0000000000000015e-05,
+    "train": 4.581626892089844,
+    "objective": 4.581626892089844,
+    "valid": 4.4476318359375,
+    "ppl": 85.42440526776542,
+    "seconds": 4.0444660999346524,
+    "tokens_s": 518523.8170333247,
+    "peak_mib": 709.27978515625,
+    "micro": 32,
+    "params": 1102592,
+    "selected_step": 256,
+    "test_ppl": 85.4706696225736,
+    "file_bytes": 4424977,
+    "approx_flops": 13873818107904
+  },
+  "fixed_gqa_113": {
+    "step": 256,
+    "tokens": 2097152,
+    "lr": 6.0000000000000015e-05,
+    "train": 4.578243732452393,
+    "objective": 4.578243732452393,
+    "valid": 4.446909427642822,
+    "ppl": 85.36271625384258,
+    "seconds": 4.023277200059965,
+    "tokens_s": 521254.66273334157,
+    "peak_mib": 709.27978515625,
+    "micro": 32,
+    "params": 1102592,
+    "selected_step": 256,
+    "test_ppl": 85.45856397008029,
+    "file_bytes": 4425023,
+    "approx_flops": 13873818107904
   },
   "ctx_128": {
     "step": 256,
@@ -236,7 +362,7 @@
     "test_ppl": 85.80323979056173,
     "file_bytes": 4623167,
     "approx_flops": 14497125236736,
-    "generation_tps": 495.19904479202467
+    "generation_tps": 584.282788985241
   },
   "ab_classic_71": {
     "step": 256,
@@ -255,7 +381,7 @@
     "test_ppl": 84.25780603043081,
     "file_bytes": 4623167,
     "approx_flops": 14497125236736,
-    "generation_tps": 527.5747473986778
+    "generation_tps": 579.8634293523991
   },
   "ab_classic_113": {
     "step": 256,
@@ -274,7 +400,7 @@
     "test_ppl": 86.23016062753388,
     "file_bytes": 4623213,
     "approx_flops": 14497125236736,
-    "generation_tps": 418.8306253825323
+    "generation_tps": 534.4986849704012
   },
   "ab_rope_42": {
     "step": 256,
@@ -293,7 +419,7 @@
     "test_ppl": 73.27366814016621,
     "file_bytes": 4614901,
     "approx_flops": 14472865382400,
-    "generation_tps": 336.56706991504575
+    "generation_tps": 374.26942331127066
   },
   "ab_rope_71": {
     "step": 256,
@@ -312,7 +438,7 @@
     "test_ppl": 73.94507539674345,
     "file_bytes": 4614901,
     "approx_flops": 14472865382400,
-    "generation_tps": 342.005686370146
+    "generation_tps": 355.24281659842165
   },
   "ab_rope_113": {
     "step": 256,
@@ -331,7 +457,7 @@
     "test_ppl": 72.01042098309019,
     "file_bytes": 4614946,
     "approx_flops": 14472865382400,
-    "generation_tps": 304.38750423466837
+    "generation_tps": 377.224116272345
   },
   "ab_rms_42": {
     "step": 256,
@@ -350,7 +476,7 @@
     "test_ppl": 87.29490716148409,
     "file_bytes": 4617294,
     "approx_flops": 14485850947584,
-    "generation_tps": 353.8184838906554
+    "generation_tps": 372.88638366291036
   },
   "ab_rms_71": {
     "step": 256,
@@ -369,7 +495,7 @@
     "test_ppl": 85.33252120839968,
     "file_bytes": 4617294,
     "approx_flops": 14485850947584,
-    "generation_tps": 347.7627035044135
+    "generation_tps": 423.7966898878472
   },
   "ab_rms_113": {
     "step": 256,
@@ -388,7 +514,7 @@
     "test_ppl": 87.91629197821904,
     "file_bytes": 4617333,
     "approx_flops": 14485850947584,
-    "generation_tps": 382.7147665130944
+    "generation_tps": 420.6261613091968
   },
   "ab_swiglu_42": {
     "step": 256,
@@ -407,7 +533,7 @@
     "test_ppl": 87.87122974386241,
     "file_bytes": 4637521,
     "approx_flops": 14542423719936,
-    "generation_tps": 499.91551165648804
+    "generation_tps": 542.1147248481481
   },
   "ab_swiglu_71": {
     "step": 256,
@@ -426,7 +552,7 @@
     "test_ppl": 87.95143218322515,
     "file_bytes": 4637521,
     "approx_flops": 14542423719936,
-    "generation_tps": 493.21873485117936
+    "generation_tps": 547.8035278001569
   },
   "ab_swiglu_113": {
     "step": 256,
@@ -445,7 +571,7 @@
     "test_ppl": 86.87487044292907,
     "file_bytes": 4637567,
     "approx_flops": 14542423719936,
-    "generation_tps": 490.776833750742
+    "generation_tps": 542.8174335592469
   },
   "ab_gqa_42": {
     "step": 256,
@@ -464,7 +590,7 @@
     "test_ppl": 85.52006684452147,
     "file_bytes": 4622215,
     "approx_flops": 14494709317632,
-    "generation_tps": 395.79726841709453
+    "generation_tps": 509.58841845304283
   },
   "ab_gqa_71": {
     "step": 256,
@@ -483,7 +609,7 @@
     "test_ppl": 84.02880950869205,
     "file_bytes": 4622215,
     "approx_flops": 14494709317632,
-    "generation_tps": 380.29812142950027
+    "generation_tps": 505.5662821855763
   },
   "ab_gqa_113": {
     "step": 256,
@@ -502,7 +628,7 @@
     "test_ppl": 85.77648347021193,
     "file_bytes": 4622261,
     "approx_flops": 14494709317632,
-    "generation_tps": 450.0794384206579
+    "generation_tps": 504.35662980835264
   },
   "ab_rope_rms_42": {
     "step": 256,
@@ -521,7 +647,7 @@
     "test_ppl": 74.33522659800143,
     "file_bytes": 4609357,
     "approx_flops": 14461591093248,
-    "generation_tps": 272.5184738450485
+    "generation_tps": 304.2961733457777
   },
   "ab_rope_rms_71": {
     "step": 256,
@@ -540,7 +666,7 @@
     "test_ppl": 75.3878829368589,
     "file_bytes": 4609357,
     "approx_flops": 14461591093248,
-    "generation_tps": 265.59141179901053
+    "generation_tps": 302.2419072762699
   },
   "ab_rope_rms_113": {
     "step": 256,
@@ -559,7 +685,7 @@
     "test_ppl": 73.36848987831566,
     "file_bytes": 4609395,
     "approx_flops": 14461591093248,
-    "generation_tps": 273.1925457791809
+    "generation_tps": 280.62140926785895
   },
   "ab_trio_42": {
     "step": 256,
@@ -578,7 +704,7 @@
     "test_ppl": 74.72376113383227,
     "file_bytes": 4611509,
     "approx_flops": 14468536860672,
-    "generation_tps": 253.34581160281772
+    "generation_tps": 297.6929382655085
   },
   "ab_trio_71": {
     "step": 256,
@@ -597,7 +723,7 @@
     "test_ppl": 73.50585253428818,
     "file_bytes": 4611509,
     "approx_flops": 14468536860672,
-    "generation_tps": 261.642708922374
+    "generation_tps": 291.39159217554436
   },
   "ab_trio_113": {
     "step": 256,
@@ -616,7 +742,7 @@
     "test_ppl": 72.53391558758095,
     "file_bytes": 4611547,
     "approx_flops": 14468536860672,
-    "generation_tps": 262.14559847374693
+    "generation_tps": 295.07298954665464
   },
   "ab_modern_42": {
     "step": 256,
@@ -635,7 +761,7 @@
     "test_ppl": 73.79593354075404,
     "file_bytes": 4615785,
     "approx_flops": 14493904011264,
-    "generation_tps": 253.8574934600705
+    "generation_tps": 289.7327972082048
   },
   "ab_modern_71": {
     "step": 256,
@@ -654,7 +780,7 @@
     "test_ppl": 77.28829034848292,
     "file_bytes": 4615785,
     "approx_flops": 14493904011264,
-    "generation_tps": 246.59088123159043
+    "generation_tps": 285.98360078096533
   },
   "ab_modern_113": {
     "step": 256,
@@ -673,6 +799,6 @@
     "test_ppl": 75.06578585750252,
     "file_bytes": 4615811,
     "approx_flops": 14493904011264,
-    "generation_tps": 258.84392199420654
+    "generation_tps": 292.5591701564925
   }
 }

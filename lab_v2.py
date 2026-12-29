@@ -430,6 +430,12 @@ elif i == 10:
     st.caption(
         "Compute is estimated as six times parameters times targets. Models can have different kernel costs."
     )
+    st.subheader("Longer Classic Large schedule")
+    st.caption(
+        "A separate cosine horizon. Compare the training and validation histories within this run."
+    )
+    curve(["long_large"])
+    summary(["long_large", "xl"])
 elif i == 11:
     rows = read("ablation")
     f = go.Figure(
@@ -479,6 +485,26 @@ elif i == 12:
         "Full recomputes the prefix. Legacy concatenates and masks. Dynamic removes redundant single-token masks. Static writes into reserved capacity."
     )
     table([{k: v for k, v in r.items() if k != "trials"} for r in rows])
+    if n in PAIR and batch == 1:
+        st.subheader("CUDA Graph diagnostic")
+        st.caption(
+            "Separate trials with 16 fixed inputs and identical buffer addresses. Replay excludes capture, prefill and live sampling."
+        )
+        traces = [r for r in read("launch") if r["model"] == n]
+        chart = go.Figure()
+        for k in ("eager_tps", "graph_tps"):
+            chart.add_bar(
+                x=[f"{r['length']} · {r['mode']}" for r in traces],
+                y=[r[k] for r in traces],
+                name="Eager" if k == "eager_tps" else "Graph replay",
+            )
+        plot(
+            chart,
+            "Impact of replay on fixed operations",
+            "Terminal prefix and path",
+            "Forced targets / second",
+        )
+        table([{k: v for k, v in r.items() if k != "trials_ms"} for r in traces])
 elif i == 13:
     st.write(
         "The selected Modern Base teacher supplies a temperature-two distribution. Both students have the same architecture and see the same tokens."
@@ -578,6 +604,18 @@ else:
                 for r in read("fixed_context")
             ]
         )
+    st.subheader("Transfer to drama")
+    st.caption(
+        "Secondary held-out comparison under the same story tokenizer. Lower bits per byte indicate better prediction."
+    )
+    table(
+        [
+            dict(
+                checkpoint=n, story_bpb=r["stories"]["bpb"], drama_bpb=r["drama"]["bpb"]
+            )
+            for n, r in read("domain")["models"].items()
+        ]
+    )
     st.code(
         "python -m v2.train pilot principal ablation scale student context flagship extend-large controls\npython -m v2.study\npython -m v2.figures"
     )

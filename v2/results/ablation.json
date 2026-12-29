@@ -19,8 +19,8 @@
     "tokens_s_sd": 3503.1348303925583,
     "peak_mib": 1009.1328125,
     "peak_mib_sd": 13.20458984375,
-    "generation_tps": 480.5348058577449,
-    "generation_tps_sd": 55.835481066315005,
+    "generation_tps": 566.2149677693471,
+    "generation_tps_sd": 27.555845674341626,
     "seconds": 4.31693616664658,
     "seconds_sd": 0.031090062513093417
   },
@@ -44,8 +44,8 @@
     "tokens_s_sd": 5165.114938042883,
     "peak_mib": 1034.2718098958333,
     "peak_mib_sd": 16.113372405439762,
-    "generation_tps": 327.6534201732867,
-    "generation_tps_sd": 20.33154619264268,
+    "generation_tps": 368.9121187273458,
+    "generation_tps_sd": 11.929791202800343,
     "seconds": 4.705087199962388,
     "seconds_sd": 0.05433168246117334
   },
@@ -69,8 +69,8 @@
     "tokens_s_sd": 3904.813179636584,
     "peak_mib": 1045.6969401041667,
     "peak_mib_sd": 7.6180415739218805,
-    "generation_tps": 361.43198463605444,
-    "generation_tps_sd": 18.67848287042724,
+    "generation_tps": 405.76974495331814,
+    "generation_tps_sd": 28.52191526149016,
     "seconds": 4.587418066648145,
     "seconds_sd": 0.03899066911216995
   },
@@ -94,8 +94,8 @@
     "tokens_s_sd": 4321.85094736913,
     "peak_mib": 1036.1477864583333,
     "peak_mib_sd": 6.898042321181584,
-    "generation_tps": 494.63702675280314,
-    "generation_tps_sd": 4.7315454562860655,
+    "generation_tps": 544.2452287358506,
+    "generation_tps_sd": 3.1015430121869523,
     "seconds": 4.528174766610998,
     "seconds_sd": 0.04202988429862235
   },
@@ -119,8 +119,8 @@
     "tokens_s_sd": 3638.580959786131,
     "peak_mib": 1030.6171875,
     "peak_mib_sd": 14.729353598236244,
-    "generation_tps": 408.7249427557509,
-    "generation_tps_sd": 36.64289321423557,
+    "generation_tps": 506.50377681565726,
+    "generation_tps_sd": 2.73899164689312,
     "seconds": 4.422845933353528,
     "seconds_sd": 0.033884991810681504
   },
@@ -144,8 +144,8 @@
     "tokens_s_sd": 7774.031591507272,
     "peak_mib": 1066.69091796875,
     "peak_mib_sd": 0.0,
-    "generation_tps": 270.43414380774664,
-    "generation_tps_sd": 4.207449729280693,
+    "generation_tps": 295.7198299633022,
+    "generation_tps_sd": 13.115896191016606,
     "seconds": 5.147372666668768,
     "seconds_sd": 0.09928585034845043
   },
@@ -169,8 +169,8 @@
     "tokens_s_sd": 1105.7570393601245,
     "peak_mib": 1085.517578125,
     "peak_mib_sd": 13.190941067876082,
-    "generation_tps": 259.04470633297956,
-    "generation_tps_sd": 4.941788677626736,
+    "generation_tps": 294.71917332923584,
+    "generation_tps_sd": 3.16553788054383,
     "seconds": 5.3369476666751625,
     "seconds_sd": 0.01502513495062075
   },
@@ -194,8 +194,8 @@
     "tokens_s_sd": 1973.9720684917586,
     "peak_mib": 977.7478841145834,
     "peak_mib_sd": 185.69575933459126,
-    "generation_tps": 253.0974322286225,
-    "generation_tps_sd": 6.16177910909225,
+    "generation_tps": 289.42518938188755,
+    "generation_tps_sd": 3.298559546863047,
     "seconds": 5.339115333355342,
     "seconds_sd": 0.026854174412609944
   }

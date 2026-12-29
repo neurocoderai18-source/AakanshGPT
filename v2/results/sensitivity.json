@@ -28,5 +28,11 @@
     "feedforward": "4_group",
     "other": "fp32"
   },
+  "rank_policy": {
+    "shared": "8_group",
+    "attention": "4_group",
+    "feedforward": "4_group",
+    "other": "fp32"
+  },
   "documents": 128
 }

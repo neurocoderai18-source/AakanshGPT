@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "modern",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 416,
+    "context": 1024,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151872,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "cf89e6bd847d0c7872ac0c9ec0932b3c75fbd424a2725f5827f1cb9202dda7c3",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.018301963806152,
+      "objective": 6.018301963806152,
+      "valid": 4.683079242706299,
+      "ppl": 108.1024342298158,
+      "seconds": 2.741937199840322,
+      "tokens_s": 382421.5959654598,
+      "peak_mib": 746.41796875,
+      "micro": 8
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.48783016204834,
+      "objective": 4.48783016204834,
+      "valid": 4.338998317718506,
+      "ppl": 76.6307412253593,
+      "seconds": 5.5229962999001145,
+      "tokens_s": 379712.7294903181,
+      "peak_mib": 765.92578125,
+      "micro": 8
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I't make her mom. \"I want to take you and his room. They asked the sun with hers and the door.\nThe little girl smiled and the boy had a time, \"Yes,"
+  },
+  "best": 256
+}

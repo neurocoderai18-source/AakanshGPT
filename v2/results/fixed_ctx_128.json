@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "modern",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 416,
+    "context": 128,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": true,
+    "rms": true,
+    "swiglu": true,
+    "bias": false,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1151872,
+  "seed": 42,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "ba1410c5f6e7256071644dc7e7082338ae1fb2eeacca34e3d9a2a3aef72d8b57",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.073355674743652,
+      "objective": 6.073355674743652,
+      "valid": 4.714447021484375,
+      "ppl": 111.54711095999308,
+      "seconds": 2.7158797001466155,
+      "tokens_s": 386090.7388288933,
+      "peak_mib": 746.8564453125,
+      "micro": 64
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.455812931060791,
+      "objective": 4.455812931060791,
+      "valid": 4.281299591064453,
+      "ppl": 72.33438406886037,
+      "seconds": 5.160900800023228,
+      "tokens_s": 406353.8675245533,
+      "peak_mib": 763.8642578125,
+      "micro": 64
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said a big, \"Let's mom and not want to take you and fun. She says it was excited for a little girl. The little girl was very very happy. She saw a time, there was a new"
+  },
+  "best": 256
+}

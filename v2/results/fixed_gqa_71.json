@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "gqa",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 512,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1102592,
+  "seed": 71,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "b8885921deda3a10611309af934d7a946bfb38f8b7bfb8704222a1743e6c99e5",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.052030086517334,
+      "objective": 6.052030086517334,
+      "valid": 4.762950420379639,
+      "ppl": 117.09088409360803,
+      "seconds": 1.9986254000104964,
+      "tokens_s": 524648.5909738229,
+      "peak_mib": 693.27197265625,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.581626892089844,
+      "objective": 4.581626892089844,
+      "valid": 4.4476318359375,
+      "ppl": 85.42440526776542,
+      "seconds": 4.0444660999346524,
+      "tokens_s": 518523.8170333247,
+      "peak_mib": 709.27978515625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's, \"Look, \"I's very excited and they made a big girl.\"\nThey could go to explore. She had a time, but he found a big girl were so happy. They"
+  },
+  "best": 256
+}

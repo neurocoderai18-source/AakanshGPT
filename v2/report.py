@@ -332,6 +332,13 @@ class Book:
 
 
 def main():
+    if (
+        read("long_large")["history"][-1]["step"] != 30720
+        or read("totals")["runs"] != 45
+    ):
+        raise ValueError(
+            "This report is specific to the completed V2 study. Finish the full run ledger first."
+        )
     b = Book()
     page = b.section
     q = read("quality")
@@ -536,7 +543,7 @@ def main():
         "@compute",
         "Dense matrix multiplication gives about two operations per parameter and position. Adding two backward products gives the rough proxy 6PN. It excludes attention terms, optimizer work and memory traffic. The Base pair used 7.44 and 7.43 PFLOP by this convention, or 8.17 and 8.18 targets per parameter. The 22.31M-position stream was sampled repeatedly.",
         (
-            f"The separate Classic Large schedule completed {runs['long_large']['tokens']:,} targets in {runs['long_large']['seconds'] / 60:.2f} training minutes. Its selected step {runs['long_large']['selected_step']:,} gave test PPL {q['long_large']['ppl']:.3f}. Its longer cosine horizon and additional exposure prevent an architecture-only comparison."
+            f"The separate Classic Large schedule completed {runs['long_large']['tokens']:,} targets in {runs['long_large']['seconds'] / 60:.2f} training minutes. Its selected step {runs['long_large']['selected_step']:,} ({q['long_large']['selected_tokens']:,} targets) gave test PPL {q['long_large']['ppl']:.3f}. Its longer cosine horizon and additional exposure prevent an architecture-only comparison."
             if "long_large" in runs
             else "Long run still in progress."
         ),
@@ -590,7 +597,7 @@ def main():
         "Timing uses the same laptop. Short decode uses static storage, one sequence, a terminal length of 64 and 16 forced steps with three measured trials. The table gives means over the three model seeds. Differences include hardware drift. Peak allocation measures live PyTorch tensors, including the training streams and any tensors still resident in the process.",
         "#A second grouping control",
         (
-            f"With hidden width fixed at 512, GQA changed development loss by {mean(fixed):+.4f} ± {stdev(fixed):.4f} nats/ID across paired seeds. This check changes parameter count to {runs['fixed_gqa_42']['params']:,}. In the primary comparison the compensated GQA effect was −0.0052 ± 0.0018. The controls answer different questions."
+            f"With hidden width fixed at 512, GQA changed development loss by {mean(fixed):+.4f} ± {stdev(fixed):.4f} nats/ID across paired seeds. This check changes parameter count to {runs['fixed_gqa_42']['params']:,}. In the primary comparison the compensated GQA effect was −0.0052 ± 0.0018. The fixed-width changes differ in sign across seeds, weakening a claim of a grouping benefit alone."
             if fixed
             else "Fixed-width analysis pending."
         ),
@@ -640,6 +647,7 @@ def main():
             "Inference",
             "A fixed-trace launch diagnostic",
             "launch, cache",
+            "@launch",
             "This secondary test captures a fixed 16-step GPU operation sequence, excluding prefill and any host decisions. Both paths include device argmax and concatenate the answers. The dynamic path begins from the same immutable prefill state. Compare ten paired timings in alternating order after warmup.",
             table(
                 "Base|IDs|Mode|Eager/s|Replay/s|Ratio|Capture ms",
@@ -705,7 +713,7 @@ def main():
                     for r, s in zip(fc, rows)
                 ],
             ),
-            "Even at equal width the count and positions of sampled windows change with context. A 1,024-ID window frequently contains multiple stories. Increasing the number of unrelated preceding tokens need not improve predictive quality on the common suffix.",
+            "At fixed width the suffix loss rose from 4.281 to 4.348 as length increased, while all four recall scores were 25%. Even at equal width the count and positions of sampled windows change with context. A 1,024-ID window frequently contains multiple stories. Increasing the number of unrelated preceding tokens need not improve predictive quality on the common suffix.",
             table(
                 "Fixed Nano|Prefix|Batch|Full ms|Dynamic ms|Static ms",
                 [
@@ -791,7 +799,7 @@ def main():
                 for n, r in read("sensitivity")["rows"].items()
             ],
         ),
-        "The tied table was most sensitive. Temporary lookup overrides separate input and output effects. The initial threshold promoted no matrices because all penalties were below 0.01. The mixed row thus duplicates group INT4 with FP32 gains. The exploratory rank rule protects only the highest-cost family with group INT8. It was specified from development sensitivity after the first study. Both policies are retained.",
+        f"The rank file compressed {z[-1]['ratio']:.2f}× at PPL {z[-1]['ppl']:.3f}. The tied table was most sensitive. Temporary lookup overrides separate input and output effects. The initial threshold promoted no matrices because all penalties were below 0.01. The mixed row thus duplicates group INT4 with FP32 gains. The exploratory rank rule protects only the highest-cost family with group INT8. It was specified from development sensitivity after the first study. Both policies are retained.",
     )
 
     gen = read("generation")
@@ -879,7 +887,8 @@ def main():
                     for k, r in d["models"].items()
                 ],
             ),
-            "The first five rows give a matched 10,485,760-target comparison. The last rows use their own development-selected exposures. Domain differences include vocabulary, syntax, document length and dialogue format. A domain gap alone cannot isolate training-set memorisation.",
+            "@domain",
+            f"Modern Base scored {d['models'][c]['drama']['ppl']:.2f} drama PPL versus {d['models'][c]['stories']['ppl']:.2f} on stories. The first five rows give a matched 10,485,760-target comparison. The last rows use their own development-selected exposures. Domain differences include vocabulary, syntax, document length and dialogue format. A domain gap alone cannot isolate training-set memorisation.",
             "V1 used the drama source for separate experiments. This follow-up should be interpreted as a transfer check for the V2 story weights, not an entirely untouched benchmark across the project. An independently sampled natural text corpus and multiple seeds would strengthen this analysis.",
         )
     page(

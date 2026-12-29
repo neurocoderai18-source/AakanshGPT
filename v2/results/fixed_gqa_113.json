@@ -1,0 +1,60 @@
+{
+  "size": "nano",
+  "variant": "gqa",
+  "config": {
+    "layers": 3,
+    "width": 128,
+    "heads": 4,
+    "kv": 2,
+    "hidden": 512,
+    "context": 256,
+    "vocab": 4096,
+    "dropout": 0.1,
+    "rope": false,
+    "rms": false,
+    "swiglu": false,
+    "bias": true,
+    "theta": 10000.0,
+    "native_gqa": false
+  },
+  "params": 1102592,
+  "seed": 113,
+  "steps": 256,
+  "batch": 8192,
+  "interval": 128,
+  "teacher": null,
+  "bf16": true,
+  "order_sha256": "f448860c67ce0ea9597e9f01c56ddea05bf86df1d09b4cee29c04d90da8b794d",
+  "history": [
+    {
+      "step": 128,
+      "tokens": 1048576,
+      "lr": 0.0003756791284614134,
+      "train": 6.023317337036133,
+      "objective": 6.023317337036133,
+      "valid": 4.760617256164551,
+      "ppl": 116.8180102864148,
+      "seconds": 2.0175516000017524,
+      "tokens_s": 519726.979968735,
+      "peak_mib": 693.27197265625,
+      "micro": 32
+    },
+    {
+      "step": 256,
+      "tokens": 2097152,
+      "lr": 6.0000000000000015e-05,
+      "train": 4.578243732452393,
+      "objective": 4.578243732452393,
+      "valid": 4.446909427642822,
+      "ppl": 85.36271625384258,
+      "seconds": 4.023277200059965,
+      "tokens_s": 521254.66273334157,
+      "peak_mib": 709.27978515625,
+      "micro": 32
+    }
+  ],
+  "samples": {
+    "256": "Once upon a time, the girl said, I's, \"Look, \"I's. He was a big box. They learned a little girl named they would be so so much and said.\nOne day, the sun.\n\"No"
+  },
+  "best": 256
+}

@@ -36,7 +36,15 @@ def test_paired_evidence():
 
 
 def test_recorded_timings():
-    for row in read("cache"):
+    for trace in read("launch"):
+        for method in ("eager", "graph"):
+            times = trace["trials_ms"][method]
+            assert len(times) == 10
+            assert trace[method + "_tps"] == pytest.approx(
+                1000 * trace["steps"] / median(times)
+            )
+        assert trace["agreement"] == 1
+    for row in read("cache") + read("context_timings"):
         times = [sum(t["decode"]) for t in row["trials"]]
         assert len(times) == 5
         assert row["tokens_s"] == pytest.approx(
